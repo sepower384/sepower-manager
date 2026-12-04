@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1004,
-   "at": "2026-12-01T06:30:36.054723+09:00",
-   "kind": "liquidation",
-   "fp": "33abbc2e7c55e6d6",
-   "refs": [
-    "whaleliquidation:3258467",
-    "url:https://t.me/whaleliquidation/3258467"
-   ],
-   "img": "32507c0496efbd791c67916284bb9b72",
-   "head": "💥 대규모 롱 청산 감지 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1014,
    "at": "2026-12-04T04:05:46.712466+09:00",
    "kind": "whale",
@@ -44,7 +29,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1019,
+   "at": "2026-12-05T05:04:16.530667+09:00",
+   "kind": "liquidation",
+   "fp": "326ef175f52df44b",
+   "refs": [
+    "whaleliquidation:3269288",
+    "url:https://t.me/whaleliquidation/3269288"
+   ],
+   "img": "fbfff7504799e182969ef08a93b56129",
+   "head": "💥 대규모 롱 청산 감지 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-04T06:04:30.532730+09:00"
+ "last_pub_at": "2026-12-05T05:04:16.530667+09:00"
 }
