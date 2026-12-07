@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1019,
-   "at": "2026-12-05T05:04:16.530667+09:00",
-   "kind": "liquidation",
-   "fp": "326ef175f52df44b",
-   "refs": [
-    "whaleliquidation:3269288",
-    "url:https://t.me/whaleliquidation/3269288"
-   ],
-   "img": "fbfff7504799e182969ef08a93b56129",
-   "head": "💥 대규모 롱 청산 감지 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1020,
    "at": "2026-12-05T07:00:49.633420+09:00",
    "kind": "liquidation",
@@ -119,7 +104,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1035,
+   "at": "2026-12-08T06:34:17.211344+09:00",
+   "kind": "whale",
+   "fp": "a5387cb2442c3bbc",
+   "refs": [
+    "whalealertkorean:178159",
+    "url:https://t.me/whalealertkorean/178159"
+   ],
+   "img": "223c9c2bc11a0f62404f71380b3bcf92",
+   "head": "🐋 고래 거래소 출금 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-08T03:04:11.747734+09:00"
+ "last_pub_at": "2026-12-08T06:34:17.211344+09:00"
 }
