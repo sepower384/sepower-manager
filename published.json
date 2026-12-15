@@ -1,51 +1,6 @@
 {
  "posts": [
   {
-   "id": 1044,
-   "at": "2026-12-10T05:34:50.411283+09:00",
-   "kind": "whale",
-   "fp": "04f7a47c225d5731",
-   "refs": [
-    "whalealertkorean:178344",
-    "url:https://t.me/whalealertkorean/178344"
-   ],
-   "img": "c411a736fefdee727a290b68b361eda3",
-   "head": "🐋 고래 거래소 출금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1049,
-   "at": "2026-12-11T02:04:34.686201+09:00",
-   "kind": "whale",
-   "fp": "6f23ca9884415ed8",
-   "refs": [
-    "whalealertkorean:178427",
-    "url:https://t.me/whalealertkorean/178427"
-   ],
-   "img": "b9ce3f1325f8ba8cbbf6d584b4923046",
-   "head": "🐋 고래 거래소 출금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1054,
-   "at": "2026-12-12T04:34:57.793101+09:00",
-   "kind": "whale",
-   "fp": "c3a5d9b9ac8517fb",
-   "refs": [
-    "whalealertkorean:178520",
-    "url:https://t.me/whalealertkorean/178520"
-   ],
-   "img": "2e94fee2c57aaad0a15c066427d85fe4",
-   "head": "🐋 고래 대량 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1059,
    "at": "2026-12-13T02:04:17.240551+09:00",
    "kind": "whale",
@@ -59,7 +14,23 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1071,
+   "at": "2026-12-15T22:47:27.191334+09:00",
+   "kind": "insight",
+   "fp": "b1670e57dc0e4ffe",
+   "refs": [
+    "coinnesskr:241901",
+    "url:https://t.me/coinnesskr/241901"
+   ],
+   "img": "0b3009a3ce37f917072c14ec451bfae7",
+   "head": "BTC '디레버리징'이라는데, 진짜 털린 게 맞을까 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-13T02:04:17.240551+09:00"
+ "last_pub_at": "2026-12-15T22:47:27.191334+09:00"
 }
