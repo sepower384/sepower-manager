@@ -30,7 +30,30 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1073,
+   "at": "2026-12-15T23:35:08.700811+09:00",
+   "kind": "insight",
+   "fp": "aa00d23f7a2d42d1",
+   "refs": [
+    "news:198979329451748",
+    "url:https://www.blockmedia.co.kr/archives/1179430",
+    "news:65668868681161",
+    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVE55SEZNOXpodndXcGZmQjdxTWYwMVRyRl9ubmdNSG02S1g1bEpIUmlzbEhXWjVaWXBkcFNDMDB4aHBHYUpzMklRcm5CVFJYbEotbTJVNkRJdTZKejNWV3ZoRU8zTHhWNWNWeGJ3",
+    "news:85420049278995",
+    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNmk1VzFYNWozTDZUeWNISXBXSG5NcHB6aWtNdFFraDZzTXF3X0VzRjBXQnV3MlZHdWdlWjBmS2hkcE5wQ2FKQjc0NEMxRGhLY0ZKZUYwNEVZUmxWWHl4TzFNY3dGSGNwWnl4U3RB",
+    "coinnesskr:241862",
+    "url:https://t.me/coinnesskr/241862",
+    "coinnesskr:241920",
+    "url:https://t.me/coinnesskr/241920"
+   ],
+   "img": "7a289ad8e72cd737dcd60891b3c76671",
+   "head": "속보) BTC 4.5만 달러대 하락, 24h -3.58%·7일 -5.06% ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-15T22:47:27.191334+09:00"
+ "last_pub_at": "2026-12-15T23:35:08.700811+09:00"
 }
