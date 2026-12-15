@@ -3,7 +3,26 @@
  "mode": "auto",
  "_mode": "approve = 강회장 DM으로 초안 → 버튼 눌러야 채널 발행 / auto = 바로 발행(하루 상한, 60~120분 무작위 간격(긴급 속보는 15분), 24시간). 봇 DM 에서 /approve /auto 로 전환",
  "schedule": {
-  "cycle_minutes": 30,
+  "cycle_minutes": 120,
+  "_cycle_minutes": "한 바퀴(수집→초안→발행) 간격(분). 2026-12-16 30 → 120: 하루 48회는 너무 잦다는 강회장 지시(하루 12회). PC 상시 구동(run.py serve)이 쓰고, GitHub Actions 는 아래 cycle_gate 로 30분 호출 중 2시간만 실제 실행",
+  "cycle_gate": {
+   "_설명": "cron-job.org 는 매시 :03·:33 에 mode=cycle 을 부른다. 여기 맞는 회차만 실제 cycle 을 돌린다 → 2시간 간격, 하루 12회. hours = KST 시(짝수만), minute_max = 분 상한(:03 호출이 몇 분 늦게 떠도 잡고 :33 호출은 거른다). hours 를 비우면 게이트 없음(매 호출 실행). 워크플로는 이 판정을 npm·playwright 설치 전에 해서 걸러진 회차는 Actions 시간을 안 쓴다",
+   "hours": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+   ],
+   "minute_max": 25
+  },
   "active_hours": [
    0,
    24

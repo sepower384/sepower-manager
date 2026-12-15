@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """세력의 매니저 실행기.
 
-  pythonw run.py serve      상시 구동(텔레그램 버튼·명령 대기 + 30분마다 한 바퀴)
+  pythonw run.py serve      상시 구동(텔레그램 버튼·명령 대기 + cycle_minutes(기본 2시간)마다 한 바퀴)
   python  run.py preview    수집→초안까지만, 전송 없이 data/preview.html 로 확인
   python  run.py collect    수집만
   python  run.py once       한 바퀴(수집→초안→전송) 1회
@@ -18,7 +18,7 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 
-from manager import pipeline, store, telegram  # noqa: E402
+from manager import gate, pipeline, store, telegram  # noqa: E402
 
 LOG = os.path.join(ROOT, "data", "manager.log")
 
@@ -138,7 +138,7 @@ def cloud(mode):
     """GitHub Actions 용 1회 실행.
     updates : LLM 없이 버튼·명령 처리(5분마다). LLM 일이 생기면 GITHUB_OUTPUT 에 need_llm=true
     llm     : updates 가 미룬 LLM 일 처리
-    cycle   : 버튼 처리 + 수집·초안·발행 (30분마다)
+    cycle   : 버튼 처리 + 수집·초안·발행 (config.json schedule.cycle_gate → 2시간마다)
     """
     db = store.connect()
     pipeline.apply_target(db)
@@ -166,8 +166,12 @@ def cloud(mode):
             time.sleep(5)
     elif mode == "cycle":
         handle_updates(db, cfg)
-        llm_tasks(db, cfg)
-        cycle(db, cfg)
+        llm_tasks(db, cfg)          # 다시쓰기·/now·/brief 는 게이트와 상관없이 처리
+        if gate.due_now(cfg):
+            cycle(db, cfg)
+        else:
+            # cron-job.org 는 30분마다 부른다 → config.json schedule.cycle_gate(짝수 시)에 맞는 회차만 실제로 돈다
+            pipeline.log("회차 건너뜀 — 2시간 간격(cycle_gate) 아님: %s" % store.now_kst().strftime("%m-%d %H:%M"))
         housekeeping(db, cfg)
 
 

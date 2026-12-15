@@ -5,6 +5,8 @@
 
   [GH] manager-updates : 12·17·22·27·42·47·52·57분 (정기 회차와 안 겹치게)  mode=updates
   [GH] manager-cycle   : 30분마다 (24시간, 03·33분)   mode=cycle
+                        └ 실제 cycle 은 config.json schedule.cycle_gate 가 짝수 시만 통과시킨다(2시간 간격).
+                          cron-job.org 는 그대로 두어도 된다 — 간격은 저장소 설정만 고쳐 바꾼다.
 """
 import json
 import sys
