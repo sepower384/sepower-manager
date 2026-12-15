@@ -96,7 +96,28 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1081,
+   "at": "2026-12-16T06:34:53.645308+09:00",
+   "kind": "insight",
+   "fp": "c5e06ca3fd6f64dc",
+   "refs": [
+    "news:47029417634400",
+    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIWFdiRjRtSG9YZkdKR1I5YWItY09HZHlvY190MDFHaWZlaXB4M0hOc0ExUGVmSkZzQ0JDd1NDMWE3UEw1alVrRUJibGFaTjZkNXRvSkx1a0NSWGJLd0VQS2czTkZmeVE",
+    "news:125819596696674",
+    "url:https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2elF5NV9qNjYwZ0xhSlRFS1FLdzM0aFdVVWUtc2xEUVcxQV9NNXVwRjhPRm9zV2F2cFRZX21TMmZGTTM0ZTU3d2o1cHJER1ZkNXFJ",
+    "news:197212400904052",
+    "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE1UbUhCd0VrempEU21BbjhWX2JSUmlmWWFDZm4yQTZGNFBFcDYtbkJ2aV9YVVZ5Wk5FRm9zdDN6VjRVbnVMTVE3TDAzWldVYnhiN3FHb0htaFJSUnZIRzF5Q3RmcGxHUTR2SUFUWFEzbw",
+    "news:26765228514711",
+    "url:https://news.google.com/rss/articles/CBMickFVX3lxTE1Va2J6OU1rT09NU1RvR21XeHA3aS0talpMNWFOeUI3c29BV0pId2JWUFBHLXpPQ0s4dDJyS1pEczdnTWZMTGJNWUVGTVFXNkZpWkd0VHM4VXFvcmpibmc2TDZCUGQ1ZnRrdm51c09JNWhnQQ"
+   ],
+   "img": "a9eae3ce1774df11ebdeb3dd2c3d436d",
+   "head": "속보) 필라델피아 반도체지수 -0.5%인데 엔비디아만 -3.6% ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-16T05:41:38.077125+09:00"
+ "last_pub_at": "2026-12-16T06:34:53.645308+09:00"
 }
