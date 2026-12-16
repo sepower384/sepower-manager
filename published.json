@@ -132,7 +132,27 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1082,
+   "at": "2026-12-16T09:30:38.966790+09:00",
+   "kind": "insight",
+   "fp": "f5d62736b4c5b829",
+   "refs": [
+    "news:173181275372879",
+    "url:https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+    "news:35203539318324",
+    "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxPS3FwMXpJWE9aNXFodGtSYnAtRnhJdjFPaWl1eGY3Q01SOGZZWWJjcVJBMHpvdXBMWllSRGE4UVZLU1ZUckpDVTY0c1lWbEVaV1JxZjllUlJ4OXZvQlVuXzlKMjZ5TmcwRHZIVDM3enFFai1weGZfWGx3Q0U5emhZWWNjaS0tclcwNTN0TkI0TEdqdkk",
+    "news:82962719301009",
+    "url:https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk"
+   ],
+   "img": "3d01f0e4c62262ab82fad3f4531cad67",
+   "head": "WisdomTree, SEC 'no-action' 받음. 토큰화 ETF 길 열림 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-16T08:00:41.224813+09:00"
+ "last_pub_at": "2026-12-16T09:30:38.966790+09:00"
 }
