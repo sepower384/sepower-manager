@@ -1,159 +1,6 @@
 {
  "posts": [
   {
-   "id": 1071,
-   "at": "2026-12-15T22:47:27.191334+09:00",
-   "kind": "insight",
-   "fp": "b1670e57dc0e4ffe",
-   "refs": [
-    "coinnesskr:241901",
-    "url:https://t.me/coinnesskr/241901"
-   ],
-   "img": "0b3009a3ce37f917072c14ec451bfae7",
-   "head": "BTC '디레버리징'이라는데, 진짜 털린 게 맞을까 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1073,
-   "at": "2026-12-15T23:35:08.700811+09:00",
-   "kind": "insight",
-   "fp": "aa00d23f7a2d42d1",
-   "refs": [
-    "news:198979329451748",
-    "url:https://www.blockmedia.co.kr/archives/1179430",
-    "news:65668868681161",
-    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTFBRVE55SEZNOXpodndXcGZmQjdxTWYwMVRyRl9ubmdNSG02S1g1bEpIUmlzbEhXWjVaWXBkcFNDMDB4aHBHYUpzMklRcm5CVFJYbEotbTJVNkRJdTZKejNWV3ZoRU8zTHhWNWNWeGJ3",
-    "news:85420049278995",
-    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNmk1VzFYNWozTDZUeWNISXBXSG5NcHB6aWtNdFFraDZzTXF3X0VzRjBXQnV3MlZHdWdlWjBmS2hkcE5wQ2FKQjc0NEMxRGhLY0ZKZUYwNEVZUmxWWHl4TzFNY3dGSGNwWnl4U3RB",
-    "coinnesskr:241862",
-    "url:https://t.me/coinnesskr/241862",
-    "coinnesskr:241920",
-    "url:https://t.me/coinnesskr/241920"
-   ],
-   "img": "7a289ad8e72cd737dcd60891b3c76671",
-   "head": "속보) BTC 4.5만 달러대 하락, 24h -3.58%·7일 -5.06% ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1072,
-   "at": "2026-12-16T01:00:44.384235+09:00",
-   "kind": "brief",
-   "fp": "a3476690a1eccfdb",
-   "refs": [],
-   "img": "07b294adbae88019eca1503199c72960",
-   "head": "☀️ 12/15(화) 아침 체크포인트 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1074,
-   "at": "2026-12-16T02:30:33.062982+09:00",
-   "kind": "whale",
-   "fp": "73ffc4d56bd02dd2",
-   "refs": [
-    "whalealertkorean:178780",
-    "url:https://t.me/whalealertkorean/178780"
-   ],
-   "img": "4eff98e2ad6d2c7cc7595a016b95044d",
-   "head": "🐋 고래 거래소 입금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1075,
-   "at": "2026-12-16T04:00:43.036263+09:00",
-   "kind": "liquidation",
-   "fp": "48a102a58ce8cf9f",
-   "refs": [
-    "whaleliquidation:3311918",
-    "url:https://t.me/whaleliquidation/3311918"
-   ],
-   "img": "d09cc05712e9a82cff47dc6f454f32c5",
-   "head": "💥 대규모 롱 청산 감지 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1078,
-   "at": "2026-12-16T05:41:38.077125+09:00",
-   "kind": "insight",
-   "fp": "3af9859c20c72401",
-   "refs": [
-    "news:196452282811585",
-    "url:https://www.blockmedia.co.kr/archives/1179459"
-   ],
-   "img": "ea2881ee620d2106b831df037fa2a03a",
-   "head": "스트래티지가 STRC 과다 발행을 인정했음 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1081,
-   "at": "2026-12-16T06:34:53.645308+09:00",
-   "kind": "insight",
-   "fp": "c5e06ca3fd6f64dc",
-   "refs": [
-    "news:47029417634400",
-    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIWFdiRjRtSG9YZkdKR1I5YWItY09HZHlvY190MDFHaWZlaXB4M0hOc0ExUGVmSkZzQ0JDd1NDMWE3UEw1alVrRUJibGFaTjZkNXRvSkx1a0NSWGJLd0VQS2czTkZmeVE",
-    "news:125819596696674",
-    "url:https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2elF5NV9qNjYwZ0xhSlRFS1FLdzM0aFdVVWUtc2xEUVcxQV9NNXVwRjhPRm9zV2F2cFRZX21TMmZGTTM0ZTU3d2o1cHJER1ZkNXFJ",
-    "news:197212400904052",
-    "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE1UbUhCd0VrempEU21BbjhWX2JSUmlmWWFDZm4yQTZGNFBFcDYtbkJ2aV9YVVZ5Wk5FRm9zdDN6VjRVbnVMTVE3TDAzWldVYnhiN3FHb0htaFJSUnZIRzF5Q3RmcGxHUTR2SUFUWFEzbw",
-    "news:26765228514711",
-    "url:https://news.google.com/rss/articles/CBMickFVX3lxTE1Va2J6OU1rT09NU1RvR21XeHA3aS0talpMNWFOeUI3c29BV0pId2JWUFBHLXpPQ0s4dDJyS1pEczdnTWZMTGJNWUVGTVFXNkZpWkd0VHM4VXFvcmpibmc2TDZCUGQ1ZnRrdm51c09JNWhnQQ"
-   ],
-   "img": "a9eae3ce1774df11ebdeb3dd2c3d436d",
-   "head": "속보) 필라델피아 반도체지수 -0.5%인데 엔비디아만 -3.6% ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1079,
-   "at": "2026-12-16T08:00:41.224813+09:00",
-   "kind": "whale",
-   "fp": "95c83f07fe2ce0f1",
-   "refs": [
-    "whalealertkorean:178826",
-    "url:https://t.me/whalealertkorean/178826"
-   ],
-   "img": "3ace84adf80e81f67a6874226359cf8f",
-   "head": "🐋 고래 거래소 입금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1082,
-   "at": "2026-12-16T09:30:38.966790+09:00",
-   "kind": "insight",
-   "fp": "f5d62736b4c5b829",
-   "refs": [
-    "news:173181275372879",
-    "url:https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
-    "news:35203539318324",
-    "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxPS3FwMXpJWE9aNXFodGtSYnAtRnhJdjFPaWl1eGY3Q01SOGZZWWJjcVJBMHpvdXBMWllSRGE4UVZLU1ZUckpDVTY0c1lWbEVaV1JxZjllUlJ4OXZvQlVuXzlKMjZ5TmcwRHZIVDM3enFFai1weGZfWGx3Q0U5emhZWWNjaS0tclcwNTN0TkI0TEdqdkk",
-    "news:82962719301009",
-    "url:https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk"
-   ],
-   "img": "3d01f0e4c62262ab82fad3f4531cad67",
-   "head": "WisdomTree, SEC 'no-action' 받음. 토큰화 ETF 길 열림 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1092,
    "at": "2026-12-18T04:05:29.265237+09:00",
    "kind": "whale",
@@ -167,7 +14,23 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1101,
+   "at": "2026-12-20T18:04:43.851616+09:00",
+   "kind": "insight",
+   "fp": "6f32ace80e2ec913",
+   "refs": [
+    "news:50042784348959",
+    "url:https://www.blockmedia.co.kr/archives/1181587"
+   ],
+   "img": "d81977cc39e87f6013bf04808b3cfe01",
+   "head": "2018년 12월 vs 지금 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-18T04:05:29.265237+09:00"
+ "last_pub_at": "2026-12-20T18:04:43.851616+09:00"
 }
