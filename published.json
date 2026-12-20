@@ -64,7 +64,24 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1104,
+   "at": "2026-12-20T22:30:38.516091+09:00",
+   "kind": "insight",
+   "fp": "13fbd58eb554bff2",
+   "refs": [
+    "news:125162512167097",
+    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pVG1WdWh6NVFkcVdYMW14S2g3QWZRR1Y1aEFFMXlXQnFnY0ZoQUw2RlFTdTVteFZsQ1BNb1lJU1NqeFJOUHJFcjg5Q1hCb1ljR3A1MTFOeW1SVDhhVlkwR2FYQi1nczdE",
+    "news:214714482166690",
+    "url:https://www.blockmedia.co.kr/archives/1181598"
+   ],
+   "img": "a4272c94a436efc4baa365e455ac9481",
+   "head": "BTC 4만6천달러대 약세, 4만7000달러 또 못 넘음 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-20T22:00:48.024267+09:00"
+ "last_pub_at": "2026-12-20T22:30:38.516091+09:00"
 }
