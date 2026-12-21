@@ -341,7 +341,24 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1122,
+   "at": "2026-12-22T03:31:02.698785+09:00",
+   "kind": "insight",
+   "fp": "70114f5b31e4aeae",
+   "refs": [
+    "news:70506236435265",
+    "url:https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
+    "news:101301478391938",
+    "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMldqQzVnVFdEaGhPd3F3SERSaFZvOU9RYWRyQ3BmMWNzVU1aX0s3Z1FxRFcwWVJOMXQtdHN1aWhBcnlxbTRYRzlyZUJxZXMyUUN1YVFVT0Z2cE51ZGlwbUdRdDhEdXZLV0poVXpHV1pzSDc2WGxJZERRalA3QXdRQ1JwaHJpcHJOY3cyZDg3SkFXVXczdkg1SG5oek1lUFI3VEQ2cXEyaUZFUWs"
+   ],
+   "img": "0111fc938f7f9ca82b7937622c82ed66",
+   "head": "역발상형으로 쓴 글 본문입니다. ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-22T02:04:53.185704+09:00"
+ "last_pub_at": "2026-12-22T03:31:02.698785+09:00"
 }
