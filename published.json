@@ -283,7 +283,26 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1119,
+   "at": "2026-12-21T22:04:45.566394+09:00",
+   "kind": "insight",
+   "fp": "3d588da53d7eb9bf",
+   "refs": [
+    "coinnesskr:242657",
+    "url:https://t.me/coinnesskr/242657",
+    "coinnesskr:242660",
+    "url:https://t.me/coinnesskr/242660",
+    "news:45418402094759",
+    "url:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMVdubE12aVNKRUY0SXpsUlFxdnJaVXY1WGlRNkU2TF9EOG1kUXdhbkN0QXdKNnpPLXpMMktCdmRXVXFlbUxLZEVlck5KaDhubUdDZldEcWVyLWRuYkRhNnhnMFZpNmk3Vm9zbUREd2N4Tk9jcG9yZzVDMTdqR3NwdlpjOUd1VjlkXzZV"
+   ],
+   "img": "925c2a518a25ee12b4f2c8cefdedb956",
+   "head": "이번 주 BTC, 두 갈래 갈림길 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-21T20:04:50.884030+09:00"
+ "last_pub_at": "2026-12-21T22:04:45.566394+09:00"
 }
