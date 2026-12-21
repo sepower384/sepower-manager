@@ -215,7 +215,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1115,
+   "at": "2026-12-21T15:00:44.550255+09:00",
+   "kind": "insight",
+   "fp": "0bfc2cf1626f1fb0",
+   "refs": [
+    "coinnesskr:242617",
+    "url:https://t.me/coinnesskr/242617",
+    "news:192730207766879",
+    "url:https://news.google.com/rss/articles/CBMidkFVX3lxTE5JX29YelMzVmlNRjNaLUpRdGZYakZ5Q051TGtUMDN5dzVXNkpoT1FDaHhSc0dKcWE5c1NURkpSRlNyQVJzOU1Sek1ZYmNyX2JfRVhhT0plaS1WeG1Bc2p5cmdpejJQWFA4dEtRd19vN0s0U01zT1E"
+   ],
+   "img": "1a3ce134f6c154f57e431bf3ed0492a5",
+   "head": "카카오페이·코인베이스 원화 스테이블코인, 어디까지 왔나 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-21T13:30:38.011090+09:00"
+ "last_pub_at": "2026-12-21T15:00:44.550255+09:00"
 }
