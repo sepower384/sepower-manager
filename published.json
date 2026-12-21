@@ -152,7 +152,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1110,
+   "at": "2026-12-21T09:00:48.398233+09:00",
+   "kind": "liquidation",
+   "fp": "fccf84ced5f18ea7",
+   "refs": [
+    "whaleliquidation:3328177",
+    "url:https://t.me/whaleliquidation/3328177"
+   ],
+   "img": "8ae35ce88eea8b84e7d7194533882ec0",
+   "head": "💥 대규모 롱 청산 감지 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-21T07:00:51.574026+09:00"
+ "last_pub_at": "2026-12-21T09:00:48.398233+09:00"
 }
