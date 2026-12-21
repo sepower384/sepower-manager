@@ -373,7 +373,23 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1124,
+   "at": "2026-12-22T07:00:49.086623+09:00",
+   "kind": "insight",
+   "fp": "e4da4f33400839bd",
+   "refs": [
+    "news:211739326810066",
+    "url:https://thedefiant.io/converge/regulation/stripe-s-bridge-wins-final-occ-approval-for-trust-bank"
+   ],
+   "img": "f0aceda2c3f47ca5c3ed894def8ad3c0",
+   "head": "Stripe 계열 브릿지, OCC 신탁은행 최종 승인 받았음 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-22T05:30:38.096155+09:00"
+ "last_pub_at": "2026-12-22T07:00:49.086623+09:00"
 }
