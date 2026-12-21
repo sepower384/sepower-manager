@@ -233,7 +233,24 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1116,
+   "at": "2026-12-21T16:30:36.868066+09:00",
+   "kind": "insight",
+   "fp": "cf2497aff9f2a0f6",
+   "refs": [
+    "coinnesskr:242628",
+    "url:https://t.me/coinnesskr/242628",
+    "news:121469875329267",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yal9LbFpvb3FFYTN0dHUzTTU0LVRCTS1nZTdqTGNCZ1FlMWtPOUFWNHJCWWN4UVUxR25yQ3RFQW1DMDNpS1ByejFPek5CM0p5"
+   ],
+   "img": "b1bcbbf38f402702d5c337c2ad507a32",
+   "head": "골드만삭스, IBIT 연계 채권 발행 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-21T15:00:44.550255+09:00"
+ "last_pub_at": "2026-12-21T16:30:36.868066+09:00"
 }
