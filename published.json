@@ -531,7 +531,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1135,
+   "at": "2026-12-23T02:00:48.413894+09:00",
+   "kind": "insight",
+   "fp": "e3e40409949f8f04",
+   "refs": [
+    "coinnesskr:242808",
+    "url:https://t.me/coinnesskr/242808",
+    "news:184987171438735",
+    "url:https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzVZa1lVMHNjRVZkZjd0b3c1TE1ZMUdUUFhzbXkxTW5TVGIxMDRBNTJHOU9Damh3UVBXODdwdjhWX0dmS2pYWmZSUmtmd2FjSnJJU0ZodWJIT0tDaDY0elktMXNIRHBtQ1Y0ZV9KdF9CcDRhX28xX1FaS0RudlhGbQ"
+   ],
+   "img": "ba2863e7e0be3dca42e7ebe5e562b7f3",
+   "head": "KBW가 코인베이스 목표가를 반 넘게 깎았음 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-23T00:05:10.863024+09:00"
+ "last_pub_at": "2026-12-23T02:00:48.413894+09:00"
 }
