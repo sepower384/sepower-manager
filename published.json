@@ -435,7 +435,24 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1129,
+   "at": "2026-12-22T14:04:54.386692+09:00",
+   "kind": "insight",
+   "fp": "426e18d05d2a0349",
+   "refs": [
+    "news:163994284026967",
+    "url:https://www.blockmedia.co.kr/archives/1182191",
+    "news:82204228069158",
+    "url:https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c"
+   ],
+   "img": "618e1cb10e13f7bd7f08ace7efc633a2",
+   "head": "속보) 美 AI 반도체 수출통제법, 상·하원 다 통과 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-22T12:05:11.171300+09:00"
+ "last_pub_at": "2026-12-22T14:04:54.386692+09:00"
 }
