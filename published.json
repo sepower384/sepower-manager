@@ -498,7 +498,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1133,
+   "at": "2026-12-22T22:04:45.554165+09:00",
+   "kind": "insight",
+   "fp": "5c4236a311568636",
+   "refs": [
+    "coinnesskr:242789",
+    "url:https://t.me/coinnesskr/242789",
+    "news:263822684695532",
+    "url:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mWXRWMFZSSWRiRDZYa0ctZTFaTzA0dEVPQkJkWkhNOFd6d245OGdzV0VVbjhLaHB4RVlMdmY4TWtzZFJkUFZCUTQyRklHQTJsNVJtdWtubklJaEZ5RTFVatIBZkFVX3lxTE80X3lubFpzQ2tHVU92MGNTc25YSVMtd2tETkNsWWowVXk0NDBia05ZS3hGNzhPMnY2Vk9FS3ZNSVZyTEg3aVpMNTFPdFV0LXJmeExVaHVpVUVBVzhmZU03Z2VSY0FvZw"
+   ],
+   "img": "1f0ec09aa174a4b7babe6e11ca54261b",
+   "head": "ETF 손실 평균 40%인데 물량은 15%만 빠졌음 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-22T20:04:39.383385+09:00"
+ "last_pub_at": "2026-12-22T22:04:45.554165+09:00"
 }
