@@ -579,7 +579,31 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1138,
+   "at": "2026-12-23T08:01:02.317339+09:00",
+   "kind": "insight",
+   "fp": "c66db662f025e3a2",
+   "refs": [
+    "news:17756067542125",
+    "url:https://www.blockmedia.co.kr/archives/1182515",
+    "news:164318284421267",
+    "url:https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+    "news:61183532255247",
+    "url:https://news.google.com/rss/articles/CBMirAFBVV95cUxORURyQ3dEVjJDbkhWNDBkbnZxX2stV09RTW1uVHdtQWJPSWFid2RPc3AwWjFwaVVsbHJvcDdzSjRROUpWaWVNWHZLUXpXRHp3ZENuTjhrYS1rRzBSb0hNeVhJZ1FKOXVJWEtGbHdzbzVOVTZURXVUX0N2dFdnN3l5OUdQUnV1UVM3TmpxMmtyNk5hT0JnbE1QWnVRVGNSRWNranJwZHlKQ3lHM2pp",
+    "news:12005282028560",
+    "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGVFUndDX2JOdVF0UWttLW5rLXp3M3hjaHlWVWFYNEpXRFE3WkJMUkZxV21FZFl6OGJGSTVlNWRXRTJsUm1DWGlsb3JKNFl4ZENfT1NBeXBjeHBnYmFDOFBwQW1RV3dSVjRTRE1WX1lGR01ITC1VMDRZMW1nSll6VUUzczFueDJQTHIyNzlKRUxFbzUxam9HZ05fSzN3M1JvM1BtUUZoOUpoanVlNEJtcQ",
+    "news:39179943737181",
+    "url:https://news.google.com/rss/articles/CBMibEFVX3lxTE10OWFLa3lTVUM4Vk5qaFg2UmRjeEc5cFZBUE1kMXFTYWNDRTYyOUhxaEZlTVJSVzliOVdJUDNVT1UwMlVQRXlqZDNmYUJQSHkxNnQzRkhOMXMxODlaR182VGFfa3c5dS1lWWJrNQ"
+   ],
+   "img": "d234c579b11c4e736a50e0889315b5e1",
+   "head": "앤트로픽이 비트코인 양자 방어를 끝냈다? 그건 아님 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-23T06:05:21.084164+09:00"
+ "last_pub_at": "2026-12-23T08:01:02.317339+09:00"
 }
