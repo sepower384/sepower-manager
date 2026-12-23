@@ -1,38 +1,6 @@
 {
  "posts": [
   {
-   "id": 1104,
-   "at": "2026-12-20T22:30:38.516091+09:00",
-   "kind": "insight",
-   "fp": "13fbd58eb554bff2",
-   "refs": [
-    "news:125162512167097",
-    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pVG1WdWh6NVFkcVdYMW14S2g3QWZRR1Y1aEFFMXlXQnFnY0ZoQUw2RlFTdTVteFZsQ1BNb1lJU1NqeFJOUHJFcjg5Q1hCb1ljR3A1MTFOeW1SVDhhVlkwR2FYQi1nczdE",
-    "news:214714482166690",
-    "url:https://www.blockmedia.co.kr/archives/1181598"
-   ],
-   "img": "a4272c94a436efc4baa365e455ac9481",
-   "head": "BTC 4만6천달러대 약세, 4만7000달러 또 못 넘음 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1105,
-   "at": "2026-12-21T00:04:44.968702+09:00",
-   "kind": "whale",
-   "fp": "0a08b031ec1c62cc",
-   "refs": [
-    "whalealertkorean:179138",
-    "url:https://t.me/whalealertkorean/179138"
-   ],
-   "img": "159e9e0a0f6b209e70b2bf30e87b2b11",
-   "head": "🐋 고래 대량 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1106,
    "at": "2026-12-21T01:30:48.968979+09:00",
    "kind": "insight",
@@ -660,7 +628,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1149,
+   "at": "2026-12-24T00:04:44.733162+09:00",
+   "kind": "whale",
+   "fp": "1ab42509ce8713ea",
+   "refs": [
+    "whalealertkorean:179292",
+    "url:https://t.me/whalealertkorean/179292"
+   ],
+   "img": "43526706e9f7a0d10c307e4edfd38544",
+   "head": "🐋 고래 거래소 출금 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-23T22:04:38.798353+09:00"
+ "last_pub_at": "2026-12-24T00:04:44.733162+09:00"
 }
