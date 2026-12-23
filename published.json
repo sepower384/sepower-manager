@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1109,
-   "at": "2026-12-21T07:00:51.574026+09:00",
-   "kind": "whale",
-   "fp": "142b4be2931a817b",
-   "refs": [
-    "whalealertkorean:179144",
-    "url:https://t.me/whalealertkorean/179144"
-   ],
-   "img": "9a83764f2577a01940f30ca67a5ad92e",
-   "head": "🐋 고래 대량 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1110,
    "at": "2026-12-21T09:00:48.398233+09:00",
    "kind": "liquidation",
@@ -650,7 +635,27 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1154,
+   "at": "2026-12-24T07:30:39.566743+09:00",
+   "kind": "insight",
+   "fp": "5421e1874f684df9",
+   "refs": [
+    "coinnesskr:243025",
+    "url:https://t.me/coinnesskr/243025",
+    "coinnesskr:243023",
+    "url:https://t.me/coinnesskr/243023",
+    "news:246401406240513",
+    "url:https://www.blockmedia.co.kr/archives/1183072"
+   ],
+   "img": "05e199a021c7e1610e5ccdfcd57120fa",
+   "head": "4년 주기설, 이번엔 진짜 시험대 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T06:01:04.587313+09:00"
+ "last_pub_at": "2026-12-24T07:30:39.566743+09:00"
 }
