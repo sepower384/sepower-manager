@@ -640,7 +640,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1152,
+   "at": "2026-12-24T04:33:54.388275+09:00",
+   "kind": "insight",
+   "fp": "7073a0462efce5fc",
+   "refs": [
+    "news:155609193261720",
+    "url:https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining"
+   ],
+   "img": "333c0be5f959c5ce0499c0d2648d1859",
+   "head": "중국, 채굴기 만드는 것까지 '채굴'로 보겠다는 초안 냄 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T03:30:41.752702+09:00"
+ "last_pub_at": "2026-12-24T04:33:54.388275+09:00"
 }
