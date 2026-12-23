@@ -655,7 +655,30 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1155,
+   "at": "2026-12-24T08:06:02.963530+09:00",
+   "kind": "insight",
+   "fp": "1491afc01e2aa015",
+   "refs": [
+    "news:267565330816763",
+    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTzFmV3VLT0pHaVN6dGE0bW9NT1lVanB4RWt0Y0E1VFhoY1p2U1RxSTZ4c0hBSTdBeVYzV3gxSW1vM1FnVzRHQ04yaElTRTZxb1JXN3dtUWZ6b182Q2twZGt5d3F5ZVZp",
+    "news:272989161814653",
+    "url:https://www.blockmedia.co.kr/archives/1183130",
+    "news:89886790331072",
+    "url:https://news.google.com/rss/articles/CBMiY0FVX3lxTFBENUU0Y1BVam0yUTFVLW85bzcyM0VnTDE3ZThIQmo2Nzd1cnRZd0phbXQ4UDFpSTF3VjEtbjdBbS1QYWNOTWtydTBtYVJmWU8wY0ZZNVFXbXl2UGJ1VzlHbGdVSQ",
+    "news:205622598647696",
+    "url:https://news.google.com/rss/articles/CBMiakFVX3lxTE1WeTg1Yzhtci1yNnhRYTh3bElQTF91eUZ6ZVZTSjd3QVJTUXpLaEc4MWVZTjJwX1NxMFEtTFVQallLZkM2c1JpNXFXYUstX211OVVxdndYSXFKRzBLU2c4czA0N2tVak5JR3c",
+    "news:267362090723842",
+    "url:https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zYXlfTE82S0kxWlRnUTVzVEZJXzBGOWREY0JXZnBYWDZ4bWwxWGNVU25yY3VrXzBJZFRyTWwwUXVJQW1wbmdKd1RaUFBHcXdOa3dfcHZ6OA"
+   ],
+   "img": "520a5681db4c8b0bc8d6a5fcf7e23436",
+   "head": "속보) 美 근원물가 3년래 최고(3.4%)인데 엔비디아는 3% 반등 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T07:30:39.566743+09:00"
+ "last_pub_at": "2026-12-24T08:06:02.963530+09:00"
 }
