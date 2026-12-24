@@ -1,37 +1,6 @@
 {
  "posts": [
   {
-   "id": 1123,
-   "at": "2026-12-22T05:30:38.096155+09:00",
-   "kind": "whale",
-   "fp": "b24fd85cb61f03e3",
-   "refs": [
-    "whalealertkorean:179188",
-    "url:https://t.me/whalealertkorean/179188"
-   ],
-   "img": "bff5f83cc40718be0b7c64e7933a4b38",
-   "head": "🐋 고래 거래소 간 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1124,
-   "at": "2026-12-22T07:00:49.086623+09:00",
-   "kind": "insight",
-   "fp": "e4da4f33400839bd",
-   "refs": [
-    "news:211739326810066",
-    "url:https://thedefiant.io/converge/regulation/stripe-s-bridge-wins-final-occ-approval-for-trust-bank"
-   ],
-   "img": "f0aceda2c3f47ca5c3ed894def8ad3c0",
-   "head": "Stripe 계열 브릿지, OCC 신탁은행 최종 승인 받았음 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1125,
    "at": "2026-12-22T08:30:41.153374+09:00",
    "kind": "whale",
@@ -669,7 +638,27 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1168,
+   "at": "2026-12-25T07:00:45.573622+09:00",
+   "kind": "insight",
+   "fp": "5f70f51c2f587455",
+   "refs": [
+    "coinnesskr:243159",
+    "url:https://t.me/coinnesskr/243159",
+    "news:30450451168930",
+    "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U",
+    "news:202984738769578",
+    "url:https://news.google.com/rss/articles/CBMifEFVX3lxTE5MOHFETHhqdlFUZldobFpNYTFyRnpVSnZqc0FrSC03RlFwQS1hSGU4RFk0bVR2Y3dUVVFnbkJsZWVFZWZYN1NYaW12bkExX3ZVb3ZxaHNRQ003bXVJRmQ4Rmt0YUEyMWdwTF9UWkptWnUwWDJRSnlkbEtNVHU"
+   ],
+   "img": "1e67f3c4883890c231a4e1b73cd2e3f1",
+   "head": "ETF에서 '알트로 돈 갔다'는 말, 진짜일까 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-25T05:00:54.877325+09:00"
+ "last_pub_at": "2026-12-25T07:00:45.573622+09:00"
 }
