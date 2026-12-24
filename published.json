@@ -1,23 +1,6 @@
 {
  "posts": [
   {
-   "id": 1122,
-   "at": "2026-12-22T03:31:02.698785+09:00",
-   "kind": "insight",
-   "fp": "70114f5b31e4aeae",
-   "refs": [
-    "news:70506236435265",
-    "url:https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
-    "news:101301478391938",
-    "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMldqQzVnVFdEaGhPd3F3SERSaFZvOU9RYWRyQ3BmMWNzVU1aX0s3Z1FxRFcwWVJOMXQtdHN1aWhBcnlxbTRYRzlyZUJxZXMyUUN1YVFVT0Z2cE51ZGlwbUdRdDhEdXZLV0poVXpHV1pzSDc2WGxJZERRalA3QXdRQ1JwaHJpcHJOY3cyZDg3SkFXVXczdkg1SG5oek1lUFI3VEQ2cXEyaUZFUWs"
-   ],
-   "img": "0111fc938f7f9ca82b7937622c82ed66",
-   "head": "역발상형으로 쓴 글 본문입니다. ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1123,
    "at": "2026-12-22T05:30:38.096155+09:00",
    "kind": "whale",
@@ -671,7 +654,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1167,
+   "at": "2026-12-25T05:00:54.877325+09:00",
+   "kind": "whale",
+   "fp": "53ef4d2ea600d209",
+   "refs": [
+    "whalealertkorean:179361",
+    "url:https://t.me/whalealertkorean/179361"
+   ],
+   "img": "787b26353c64e1691d20eb7529818616",
+   "head": "🐋 고래 대량 이동 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-25T03:30:44.700011+09:00"
+ "last_pub_at": "2026-12-25T05:00:54.877325+09:00"
 }
