@@ -660,7 +660,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1163,
+   "at": "2026-12-24T22:04:42.621256+09:00",
+   "kind": "insight",
+   "fp": "00f5815b31dcedbf",
+   "refs": [
+    "news:33121573108368",
+    "url:https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+   ],
+   "img": "a815b56b4b998e0b37dbaba2999219af",
+   "head": "은행 앱에서 BTC를 바로 사는 길이 러시아에서 열림 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T20:05:03.146164+09:00"
+ "last_pub_at": "2026-12-24T22:04:42.621256+09:00"
 }
