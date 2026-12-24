@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1121,
-   "at": "2026-12-22T02:04:53.185704+09:00",
-   "kind": "whale",
-   "fp": "bcd28ad62d6429de",
-   "refs": [
-    "whalealertkorean:179183",
-    "url:https://t.me/whalealertkorean/179183"
-   ],
-   "img": "f7a1759c980589b242bfd19524752a0e",
-   "head": "🐋 고래 대량 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1122,
    "at": "2026-12-22T03:31:02.698785+09:00",
    "kind": "insight",
@@ -667,7 +652,26 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1166,
+   "at": "2026-12-25T03:30:44.700011+09:00",
+   "kind": "insight",
+   "fp": "61b6857d93332bf6",
+   "refs": [
+    "news:195683159841680",
+    "url:https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+    "news:148813341947064",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnhnTERFN21odHktME5QamZFSzVYYmE5S2lPZlAzaFd3elJuOW4wLUlUcEtiZjRlUm9yR3UtSTFLS21UVW5rc2sxb21GSzJS",
+    "news:68090541588841",
+    "url:https://news.google.com/rss/articles/CBMiVEFVX3lxTE52ZjEtZnNuT0tndDlPV2J6aENrbHUzdkVKeWRVOXN3WFJMOENVV1JCRy1jQU5nM05sUnZ4SlphZmx4enVSdm5KNDZzYTFzZ1Z3QzhVLQ"
+   ],
+   "img": "c4ef8d2366cead9ca8c967a1f1eace40",
+   "head": "5만달러 코앞인데 ETF 돈은 아직임 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-25T02:00:52.086515+09:00"
+ "last_pub_at": "2026-12-25T03:30:44.700011+09:00"
 }
