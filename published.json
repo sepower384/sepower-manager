@@ -1,49 +1,6 @@
 {
  "posts": [
   {
-   "id": 1119,
-   "at": "2026-12-21T22:04:45.566394+09:00",
-   "kind": "insight",
-   "fp": "3d588da53d7eb9bf",
-   "refs": [
-    "coinnesskr:242657",
-    "url:https://t.me/coinnesskr/242657",
-    "coinnesskr:242660",
-    "url:https://t.me/coinnesskr/242660",
-    "news:45418402094759",
-    "url:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMVdubE12aVNKRUY0SXpsUlFxdnJaVXY1WGlRNkU2TF9EOG1kUXdhbkN0QXdKNnpPLXpMMktCdmRXVXFlbUxLZEVlck5KaDhubUdDZldEcWVyLWRuYkRhNnhnMFZpNmk3Vm9zbUREd2N4Tk9jcG9yZzVDMTdqR3NwdlpjOUd1VjlkXzZV"
-   ],
-   "img": "925c2a518a25ee12b4f2c8cefdedb956",
-   "head": "이번 주 BTC, 두 갈래 갈림길 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1120,
-   "at": "2026-12-22T00:04:59.585006+09:00",
-   "kind": "insight",
-   "fp": "dd167d2ad59bea63",
-   "refs": [
-    "news:272103201939720",
-    "url:https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-    "news:199261826818033",
-    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTFBjS0FZeTJ6azFsV2NfUXJfcjBMTnV5THUtajIwQ3Znd3ktWk9Fb0JxVTE0WVNJMWNOSVpsR0FsaHNMR1RGNGhrVzV4YzVleWY3Z2pGUDU1UUt6UEtiaDNCQUNhTFUtYUI5eGlPME5B",
-    "news:181703466682231",
-    "url:https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZWxjbjhuSmNxYkJscXo4RWNiTGNjTlc2TC1jSy1jeF9xUF9SeUVGS2p1OFRIcGlnSDN4bmIyWEJNTmZJWHFxMlVWdkxoQzRDeEZiT2pR",
-    "coinnesskr:242672",
-    "url:https://t.me/coinnesskr/242672",
-    "news:49785387797754",
-    "url:https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target"
-   ],
-   "img": "e1e95abbb3924112b7058481ecdcbb80",
-   "head": "ETH 76주 연속 매수한 비트마인, 5% 채우고도 멈춘다는 말은 안 했음 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1121,
    "at": "2026-12-22T02:04:53.185704+09:00",
    "kind": "whale",
@@ -675,7 +632,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1164,
+   "at": "2026-12-25T00:05:10.479226+09:00",
+   "kind": "whale",
+   "fp": "229afc6c719d5905",
+   "refs": [
+    "whalealertkorean:179349",
+    "url:https://t.me/whalealertkorean/179349"
+   ],
+   "img": "06a77f0576c6444b53a90dff4f8eceb6",
+   "head": "🐋 고래 거래소 간 이동 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T22:04:42.621256+09:00"
+ "last_pub_at": "2026-12-25T00:05:10.479226+09:00"
 }
