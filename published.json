@@ -1,23 +1,6 @@
 {
  "posts": [
   {
-   "id": 1116,
-   "at": "2026-12-21T16:30:36.868066+09:00",
-   "kind": "insight",
-   "fp": "cf2497aff9f2a0f6",
-   "refs": [
-    "coinnesskr:242628",
-    "url:https://t.me/coinnesskr/242628",
-    "news:121469875329267",
-    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yal9LbFpvb3FFYTN0dHUzTTU0LVRCTS1nZTdqTGNCZ1FlMWtPOUFWNHJCWWN4UVUxR25yQ3RFQW1DMDNpS1ByejFPek5CM0p5"
-   ],
-   "img": "b1bcbbf38f402702d5c337c2ad507a32",
-   "head": "골드만삭스, IBIT 연계 채권 발행 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1117,
    "at": "2026-12-21T18:30:40.320624+09:00",
    "kind": "insight",
@@ -679,7 +662,23 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1161,
+   "at": "2026-12-24T18:04:37.312738+09:00",
+   "kind": "insight",
+   "fp": "6082b03f6f86adc5",
+   "refs": [
+    "news:264171091527938",
+    "url:https://www.blockmedia.co.kr/archives/1183302"
+   ],
+   "img": "0fdfbac10baba74e230a11a8f028cc6b",
+   "head": "씨티가 내놓는 '연 39.7%' 비트코인 채권, 그 금리는 어디서 나올까 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T16:04:35.552273+09:00"
+ "last_pub_at": "2026-12-24T18:04:37.312738+09:00"
 }
