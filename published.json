@@ -1,24 +1,6 @@
 {
  "posts": [
   {
-   "id": 1111,
-   "at": "2026-12-21T10:04:27.277612+09:00",
-   "kind": "insight",
-   "fp": "9655715c0c572142",
-   "refs": [
-    "coinnesskr:242589",
-    "url:https://t.me/coinnesskr/242589",
-    "news:41909534368034",
-    "url:https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcTFrSmFRRkVRS2pHRjRkalJxWHN0OUFlc2JnNWpTV3ZTbDI3dl9vSkJLTWlJUzlleWxyMkl2YzdOOU5RSFF5bTkyVlpZWDdJYVNyUTEzLTJRU2VvMGFxREhJTHpkdw"
-   ],
-   "img": "4eadafaf92912b33f2061770dbeb3858",
-   "head": "다들 양자 위협 오니 빨리 갈아타야 한다고 하는데 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1113,
    "at": "2026-12-21T12:04:40.781543+09:00",
    "kind": "liquidation",
@@ -675,7 +657,31 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1157,
+   "at": "2026-12-24T10:04:53.281902+09:00",
+   "kind": "insight",
+   "fp": "6db771954c8d1325",
+   "refs": [
+    "news:172993371320605",
+    "url:https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BOGYyMWxCam5xbC1Uc1dKYkVTelVmQlU3RzJib21OeWVrZ0g0OTJ3UTRYS2hfY3ZDQnFyQ19ndHRaNVdlQThQeFZaSG5vQVNfT3JsX1dQR0ctRGZ1S2UxandR",
+    "news:177041218448823",
+    "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE16VWtsdkRxRW5YODZtUzJvV1UwZ1g4WlVCWEZvenl1RFF2RlpxZDB0ZzhVc3BfQTVQV1F0OTBZaVZZREpYT3RpVFBDMXhWOGMtcjBFcF9TbzdMc1p2ZHhkTlR5RVJhVGwwamN4cFlEMA",
+    "news:207677848017692",
+    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR04tQjBtTEVXdXNkLTRwdVl5V0wzQWNhRzJpV2NHX1N6dk8tZU8tcG1jU080ZmRGcmZuRXNNMDdnMGZMd2ZJZHdHOG9mSjF2V2JGRGVOTUxmRkJzU2pOYVhOYWt5ajFwTjh0UlFR0gFzQVVfeXFMTjAteWhZNWlZVmZKeXdndDFHWmliZEFhTTJTMFpFLUFCemIxRzdSTF9Ycjk3NUlPaVBqWnRQbVZmbUxubHBiZFFVcmRvMmRFekt3cko2eDNuOWFsTEdBcjQySUhBbHIxZFdobzVBU0lwaHpwSQ",
+    "news:112880309703289",
+    "url:https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1BwZ3FmX3JsSi1va1EzZmR1VXJ4SU1lSmVMUm9zb1FJTFMyOVpmT2hSeXliendLWG1fOFJPajNXZjVkUDJqQlMzTVZoVG1jZzFrR1l5LWRmQ21odFc0QWlHT1o3UXY4dHhUZmt3bXdQbk1KUFpETG9YYURxdkVPXw",
+    "news:147162413113018",
+    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UVjEzSDZsb3F6SW1kSnRjaFVPY0dLS09Ba0QwM0ZuVVNva3VzMmZBYXNsYUJ3cFJraUNtQ1p0dW1EeDc4NHE4dDczcEdzVDNpYzM2emJaT2tXcHBRNDdYZzZDRFlsZHRh"
+   ],
+   "img": "304c7301805011c4f90e6afcb63f6bc8",
+   "head": "속보) SK하이닉스, AI·반도체 펀드에 최대 13.4조 출자 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-24T09:23:42.584524+09:00"
+ "last_pub_at": "2026-12-24T10:04:53.281902+09:00"
 }
