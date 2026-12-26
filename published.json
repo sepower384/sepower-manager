@@ -1,200 +1,6 @@
 {
  "posts": [
   {
-   "id": 1137,
-   "at": "2026-12-23T06:05:21.084164+09:00",
-   "kind": "whale",
-   "fp": "cbe1713f955ac93f",
-   "refs": [
-    "whalealertkorean:179242",
-    "url:https://t.me/whalealertkorean/179242"
-   ],
-   "img": "75628459fb23fa88d23dd5c37268c28d",
-   "head": "🐋 고래 대량 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1138,
-   "at": "2026-12-23T08:01:02.317339+09:00",
-   "kind": "insight",
-   "fp": "c66db662f025e3a2",
-   "refs": [
-    "news:17756067542125",
-    "url:https://www.blockmedia.co.kr/archives/1182515",
-    "news:164318284421267",
-    "url:https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
-    "news:61183532255247",
-    "url:https://news.google.com/rss/articles/CBMirAFBVV95cUxORURyQ3dEVjJDbkhWNDBkbnZxX2stV09RTW1uVHdtQWJPSWFid2RPc3AwWjFwaVVsbHJvcDdzSjRROUpWaWVNWHZLUXpXRHp3ZENuTjhrYS1rRzBSb0hNeVhJZ1FKOXVJWEtGbHdzbzVOVTZURXVUX0N2dFdnN3l5OUdQUnV1UVM3TmpxMmtyNk5hT0JnbE1QWnVRVGNSRWNranJwZHlKQ3lHM2pp",
-    "news:12005282028560",
-    "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGVFUndDX2JOdVF0UWttLW5rLXp3M3hjaHlWVWFYNEpXRFE3WkJMUkZxV21FZFl6OGJGSTVlNWRXRTJsUm1DWGlsb3JKNFl4ZENfT1NBeXBjeHBnYmFDOFBwQW1RV3dSVjRTRE1WX1lGR01ITC1VMDRZMW1nSll6VUUzczFueDJQTHIyNzlKRUxFbzUxam9HZ05fSzN3M1JvM1BtUUZoOUpoanVlNEJtcQ",
-    "news:39179943737181",
-    "url:https://news.google.com/rss/articles/CBMibEFVX3lxTE10OWFLa3lTVUM4Vk5qaFg2UmRjeEc5cFZBUE1kMXFTYWNDRTYyOUhxaEZlTVJSVzliOVdJUDNVT1UwMlVQRXlqZDNmYUJQSHkxNnQzRkhOMXMxODlaR182VGFfa3c5dS1lWWJrNQ"
-   ],
-   "img": "d234c579b11c4e736a50e0889315b5e1",
-   "head": "앤트로픽이 비트코인 양자 방어를 끝냈다? 그건 아님 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1139,
-   "at": "2026-12-23T10:00:50.270761+09:00",
-   "kind": "liquidation",
-   "fp": "6abb10206c113db5",
-   "refs": [
-    "whaleliquidation:3335974",
-    "url:https://t.me/whaleliquidation/3335974"
-   ],
-   "img": "5d34ff17de38b9f2ad24d83b7cc9921a",
-   "head": "💥 대규모 롱 청산 감지 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1142,
-   "at": "2026-12-23T11:30:38.876090+09:00",
-   "kind": "whale",
-   "fp": "31a97383f088adea",
-   "refs": [
-    "whalealertkorean:179253",
-    "url:https://t.me/whalealertkorean/179253"
-   ],
-   "img": "f5b2ddabe395f7db0982af02b99636c3",
-   "head": "🐋 고래 거래소 입금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1144,
-   "at": "2026-12-23T14:04:47.257528+09:00",
-   "kind": "insight",
-   "fp": "cb02685ca12a0568",
-   "refs": [
-    "coinnesskr:242906",
-    "url:https://t.me/coinnesskr/242906"
-   ],
-   "img": "45cbcf6f0876e7b7d4722e09e499d4b6",
-   "head": "기관 ETF 비중 27.6%, 역대 최대… 근데 9월 말 사진임 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1145,
-   "at": "2026-12-23T16:04:49.555852+09:00",
-   "kind": "insight",
-   "fp": "5a8a1b38bf7a5cfe",
-   "refs": [
-    "coinnesskr:242938",
-    "url:https://t.me/coinnesskr/242938"
-   ],
-   "img": "1548424acd486fe19d3d038e53464d0f",
-   "head": "이더리움 '양자 대비' 뉴스, 진짜 볼 건 권한 구조임 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1146,
-   "at": "2026-12-23T18:04:38.692898+09:00",
-   "kind": "insight",
-   "fp": "090afa337e2ecf42",
-   "refs": [
-    "coinnesskr:242950",
-    "url:https://t.me/coinnesskr/242950"
-   ],
-   "img": "bd6f5849382dfa96abca84f048f23255",
-   "head": "이 MOU, '토큰화 ETF 출시'로 읽으면 앞서간 거임 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1147,
-   "at": "2026-12-23T20:04:51.579474+09:00",
-   "kind": "insight",
-   "fp": "fb09f80739d4583d",
-   "refs": [
-    "coinnesskr:242971",
-    "url:https://t.me/coinnesskr/242971"
-   ],
-   "img": "16cd652117994a29f64dec16f0d042a2",
-   "head": "UAE가 트럼프 코인사 지분을 내놨는데, 돈의 흔적은 그대로임 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1148,
-   "at": "2026-12-23T22:04:38.798353+09:00",
-   "kind": "insight",
-   "fp": "d9b909f2feb3c74f",
-   "refs": [
-    "coinnesskr:242980",
-    "url:https://t.me/coinnesskr/242980"
-   ],
-   "img": "ae4d5fc144caeafb5f10fb5b470059c6",
-   "head": "알트 매수세는 다 어디로 갔을까? 🤔 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1149,
-   "at": "2026-12-24T00:04:44.733162+09:00",
-   "kind": "whale",
-   "fp": "1ab42509ce8713ea",
-   "refs": [
-    "whalealertkorean:179292",
-    "url:https://t.me/whalealertkorean/179292"
-   ],
-   "img": "43526706e9f7a0d10c307e4edfd38544",
-   "head": "🐋 고래 거래소 출금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1150,
-   "at": "2026-12-24T01:30:38.313296+09:00",
-   "kind": "insight",
-   "fp": "fd36fa7826d6d46b",
-   "refs": [
-    "news:162330449738120",
-    "url:https://www.blockmedia.co.kr/archives/1183046",
-    "coinnesskr:243000",
-    "url:https://t.me/coinnesskr/243000"
-   ],
-   "img": "9754ae5dfffe8831baa102a92b6ab72b",
-   "head": "PCE는 반반인데 1월 인상 확률은 85% ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1151,
-   "at": "2026-12-24T03:30:41.752702+09:00",
-   "kind": "whale",
-   "fp": "f07eb8092667501e",
-   "refs": [
-    "whalealertkorean:179298",
-    "url:https://t.me/whalealertkorean/179298"
-   ],
-   "img": "10921cc3c193ccf2e81d525104c16602",
-   "head": "🐋 고래 거래소 간 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1152,
    "at": "2026-12-24T04:33:54.388275+09:00",
    "kind": "insight",
@@ -526,7 +332,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1177,
+   "at": "2026-12-27T04:04:18.271811+09:00",
+   "kind": "whale",
+   "fp": "f2ce548d004614a7",
+   "refs": [
+    "whalealertkorean:179474",
+    "url:https://t.me/whalealertkorean/179474"
+   ],
+   "img": "f20c154e4a41207207c7e71958beb4dc",
+   "head": "🐋 고래 대량 이동 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-26T04:04:56.336567+09:00"
+ "last_pub_at": "2026-12-27T04:04:18.271811+09:00"
 }
