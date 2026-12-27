@@ -1,162 +1,6 @@
 {
  "posts": [
   {
-   "id": 1153,
-   "at": "2026-12-24T06:01:04.587313+09:00",
-   "kind": "whale",
-   "fp": "0dc5d5633bd45469",
-   "refs": [
-    "whalealertkorean:179316",
-    "url:https://t.me/whalealertkorean/179316"
-   ],
-   "img": "57f0a5ea3b529cf8226fbba779942e67",
-   "head": "🐋 고래 거래소 입금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1154,
-   "at": "2026-12-24T07:30:39.566743+09:00",
-   "kind": "insight",
-   "fp": "5421e1874f684df9",
-   "refs": [
-    "coinnesskr:243025",
-    "url:https://t.me/coinnesskr/243025",
-    "coinnesskr:243023",
-    "url:https://t.me/coinnesskr/243023",
-    "news:246401406240513",
-    "url:https://www.blockmedia.co.kr/archives/1183072"
-   ],
-   "img": "05e199a021c7e1610e5ccdfcd57120fa",
-   "head": "4년 주기설, 이번엔 진짜 시험대 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1155,
-   "at": "2026-12-24T08:06:02.963530+09:00",
-   "kind": "insight",
-   "fp": "1491afc01e2aa015",
-   "refs": [
-    "news:267565330816763",
-    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTzFmV3VLT0pHaVN6dGE0bW9NT1lVanB4RWt0Y0E1VFhoY1p2U1RxSTZ4c0hBSTdBeVYzV3gxSW1vM1FnVzRHQ04yaElTRTZxb1JXN3dtUWZ6b182Q2twZGt5d3F5ZVZp",
-    "news:272989161814653",
-    "url:https://www.blockmedia.co.kr/archives/1183130",
-    "news:89886790331072",
-    "url:https://news.google.com/rss/articles/CBMiY0FVX3lxTFBENUU0Y1BVam0yUTFVLW85bzcyM0VnTDE3ZThIQmo2Nzd1cnRZd0phbXQ4UDFpSTF3VjEtbjdBbS1QYWNOTWtydTBtYVJmWU8wY0ZZNVFXbXl2UGJ1VzlHbGdVSQ",
-    "news:205622598647696",
-    "url:https://news.google.com/rss/articles/CBMiakFVX3lxTE1WeTg1Yzhtci1yNnhRYTh3bElQTF91eUZ6ZVZTSjd3QVJTUXpLaEc4MWVZTjJwX1NxMFEtTFVQallLZkM2c1JpNXFXYUstX211OVVxdndYSXFKRzBLU2c4czA0N2tVak5JR3c",
-    "news:267362090723842",
-    "url:https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zYXlfTE82S0kxWlRnUTVzVEZJXzBGOWREY0JXZnBYWDZ4bWwxWGNVU25yY3VrXzBJZFRyTWwwUXVJQW1wbmdKd1RaUFBHcXdOa3dfcHZ6OA"
-   ],
-   "img": "520a5681db4c8b0bc8d6a5fcf7e23436",
-   "head": "속보) 美 근원물가 3년래 최고(3.4%)인데 엔비디아는 3% 반등 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1156,
-   "at": "2026-12-24T09:23:42.584524+09:00",
-   "kind": "brief",
-   "fp": "feb1db2c5d158ec6",
-   "refs": [],
-   "img": "f53b92f636de8c015116d0a05e037a86",
-   "head": "☀️ 12/24(목) 아침 체크포인트 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1157,
-   "at": "2026-12-24T10:04:53.281902+09:00",
-   "kind": "insight",
-   "fp": "6db771954c8d1325",
-   "refs": [
-    "news:172993371320605",
-    "url:https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BOGYyMWxCam5xbC1Uc1dKYkVTelVmQlU3RzJib21OeWVrZ0g0OTJ3UTRYS2hfY3ZDQnFyQ19ndHRaNVdlQThQeFZaSG5vQVNfT3JsX1dQR0ctRGZ1S2UxandR",
-    "news:177041218448823",
-    "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE16VWtsdkRxRW5YODZtUzJvV1UwZ1g4WlVCWEZvenl1RFF2RlpxZDB0ZzhVc3BfQTVQV1F0OTBZaVZZREpYT3RpVFBDMXhWOGMtcjBFcF9TbzdMc1p2ZHhkTlR5RVJhVGwwamN4cFlEMA",
-    "news:207677848017692",
-    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR04tQjBtTEVXdXNkLTRwdVl5V0wzQWNhRzJpV2NHX1N6dk8tZU8tcG1jU080ZmRGcmZuRXNNMDdnMGZMd2ZJZHdHOG9mSjF2V2JGRGVOTUxmRkJzU2pOYVhOYWt5ajFwTjh0UlFR0gFzQVVfeXFMTjAteWhZNWlZVmZKeXdndDFHWmliZEFhTTJTMFpFLUFCemIxRzdSTF9Ycjk3NUlPaVBqWnRQbVZmbUxubHBiZFFVcmRvMmRFekt3cko2eDNuOWFsTEdBcjQySUhBbHIxZFdobzVBU0lwaHpwSQ",
-    "news:112880309703289",
-    "url:https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1BwZ3FmX3JsSi1va1EzZmR1VXJ4SU1lSmVMUm9zb1FJTFMyOVpmT2hSeXliendLWG1fOFJPajNXZjVkUDJqQlMzTVZoVG1jZzFrR1l5LWRmQ21odFc0QWlHT1o3UXY4dHhUZmt3bXdQbk1KUFpETG9YYURxdkVPXw",
-    "news:147162413113018",
-    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UVjEzSDZsb3F6SW1kSnRjaFVPY0dLS09Ba0QwM0ZuVVNva3VzMmZBYXNsYUJ3cFJraUNtQ1p0dW1EeDc4NHE4dDczcEdzVDNpYzM2emJaT2tXcHBRNDdYZzZDRFlsZHRh"
-   ],
-   "img": "304c7301805011c4f90e6afcb63f6bc8",
-   "head": "속보) SK하이닉스, AI·반도체 펀드에 최대 13.4조 출자 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1158,
-   "at": "2026-12-24T12:04:36.365767+09:00",
-   "kind": "insight",
-   "fp": "ef7b44be86161391",
-   "refs": [
-    "coinnesskr:243065",
-    "url:https://t.me/coinnesskr/243065"
-   ],
-   "img": "4fcd6edef19cfcd9088e344306c162a7",
-   "head": "해커가 동결 피하려고 디파이에서 ETH 빌리는 중 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1159,
-   "at": "2026-12-24T14:04:39.351722+09:00",
-   "kind": "insight",
-   "fp": "05e6e3256da979a7",
-   "refs": [
-    "coinnesskr:243078",
-    "url:https://t.me/coinnesskr/243078"
-   ],
-   "img": "af32a52a762f60083820bcffa5706ff6",
-   "head": "서클, 해킹 자금 안 얼린 책임 소송 못 털어냄 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1160,
-   "at": "2026-12-24T16:04:35.552273+09:00",
-   "kind": "insight",
-   "fp": "fb4aaf578e770b82",
-   "refs": [
-    "coinnesskr:243088",
-    "url:https://t.me/coinnesskr/243088"
-   ],
-   "img": "463eac514f137b1b27930bb2e51b027a",
-   "head": "이더리움 유통량이 역대 최대를 찍었음 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1161,
-   "at": "2026-12-24T18:04:37.312738+09:00",
-   "kind": "insight",
-   "fp": "6082b03f6f86adc5",
-   "refs": [
-    "news:264171091527938",
-    "url:https://www.blockmedia.co.kr/archives/1183302"
-   ],
-   "img": "0fdfbac10baba74e230a11a8f028cc6b",
-   "head": "씨티가 내놓는 '연 39.7%' 비트코인 채권, 그 금리는 어디서 나올까 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1162,
    "at": "2026-12-24T20:05:03.146164+09:00",
    "kind": "insight",
@@ -347,7 +191,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1179,
+   "at": "2026-12-27T18:04:52.136240+09:00",
+   "kind": "insight",
+   "fp": "8d4d14856bfc8fb4",
+   "refs": [
+    "news:197404629138204",
+    "url:https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYm1zb2NxdHlYckQwdllZU1MyMl9QNjh6RWtGUmpCdzJjQkxJZFF3bDdaM1ljQU1Ib0d0S29jdE9PdDM3RS1aWHVkQzlMTlpSQU45c3l5ZldXUjc0VzlJcjFYWHRnMzk4VVlyYjhiWTJoc0VLM0E",
+    "news:178685243715721",
+    "url:https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcGs3V3g5UDYxMXYxbTJKTnBvZ3dYOEQxdm1rOU5ERks2SUZZLXhqcms1alNla204ejg5YmlMcEsxWHYtMkxJaGNiMmZBQXVyTlBLTzFDNjJHWS1GUmlueXp3YlB4YVE5ZmpkSkNiRjVER00"
+   ],
+   "img": "179138a72b0fe085a0abffb6983cdf55",
+   "head": "CLARITY는 멈췄는데 SEC·CFTC는 규칙을 쓰는 중 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-27T06:00:46.748188+09:00"
+ "last_pub_at": "2026-12-27T18:04:52.136240+09:00"
 }
