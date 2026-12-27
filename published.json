@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "id": 1165,
-   "at": "2026-12-25T02:00:52.086515+09:00",
-   "kind": "insight",
-   "fp": "9e9e8dc3970f47f0",
-   "refs": [
-    "coinnesskr:243141",
-    "url:https://t.me/coinnesskr/243141",
-    "news:234276513395583",
-    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EaGppaXN5YXFVck51RDZEblJzVGE0MzFMalgtd1c5WUdXQ29wNjhfOTk5OU9CVG1BXzlQSUZlWUpLUnNyZ05pbGR5czlQSG5KRDE4Uk95Nm5FV2NGdVdwdDJFbWlVQzg",
-    "news:214402305082728",
-    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Ql9UcUJUYXFBZUpYdHZPTDNKaDNDdVVuRUF2d09DMS1aN2F4a1NUd0plLVA3a1FNWkdkVl9Cd2dsTm1QNUNzU3BVUWswMEVhOFdoYjhlT2tDWXo5akxiMXlUZFJrMnJmbzhHNXZB"
-   ],
-   "img": "d1d04c9af0876a99dfeda385df6b6804",
-   "head": "ETF가 줄줄이 문 닫는다고 '기관 떠난다'로 읽으면 반만 본 거임 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1166,
    "at": "2026-12-25T03:30:44.700011+09:00",
    "kind": "insight",
@@ -237,7 +217,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1185,
+   "at": "2026-12-28T03:00:43.937776+09:00",
+   "kind": "whale",
+   "fp": "03e5be06d96dd650",
+   "refs": [
+    "whalealertkorean:179505",
+    "url:https://t.me/whalealertkorean/179505"
+   ],
+   "img": "8268248cf94aa126a5438d09a80b78c2",
+   "head": "🐋 고래 대량 이동 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-28T01:33:50.668218+09:00"
+ "last_pub_at": "2026-12-28T03:00:43.937776+09:00"
 }
