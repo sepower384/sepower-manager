@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "id": 1170,
-   "at": "2026-12-25T11:00:43.149404+09:00",
-   "kind": "brief",
-   "fp": "cb080efcd451f870",
-   "refs": [],
-   "img": "c1429e91ceda555504e72f143259c0f7",
-   "head": "☀️ 12/25(금) 아침, 공포 속 반등한 비트코인 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1174,
    "at": "2026-12-26T04:04:56.336567+09:00",
    "kind": "whale",
@@ -221,7 +208,25 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1191,
+   "at": "2026-12-28T12:05:40.338655+09:00",
+   "kind": "insight",
+   "fp": "58860b73b1b5cebe",
+   "refs": [
+    "news:3292824997794",
+    "url:https://news.google.com/rss/articles/CBMia0FVX3lxTFBMNkhfNFdsaUFxWTdoZ2NTM2lxTDN0dmVzamZmSnBkQmt2VUtSR1UtZVg4akVqWnd6S2VGeWxVMXh2ZG16aHc1WUR3RnRpY3ByWVl5R1B3bU11cmZwZXNqeWpnZlFCTEY4OFQw0gFvQVVfeXFMTksxem5STDExVHh2Z0RSNUVCZ01MZ0lyckxIQmZtWmhoQURnb2lIaE0yZEltOXh4SG1uZjVwSmdVZ0l3M0N4b3ZlNjhoNTVVTFVyenBXQXh3LTBlMi03N0NOUnFTY3NzTHZTbXR2MmhF",
+    "news:104842287250512",
+    "url:https://news.google.com/rss/articles/CBMibEFVX3lxTE1VQTE3YlMxTm1oMGlNSlBKVF8xMHlQcWhwRzQ3VE1SejRjcHdLY1RXbl9tblFjRHFqZ095Zi01YkNwUEQ2WWxYWGxsUE1Tc0RHcWp0cENDOC1QRkhTdVA2QWtRMkJNYjltdWFtbA"
+   ],
+   "img": "5a176402c80dae920bffbd7bb9e4186f",
+   "head": "속보) 거래소 4곳에 '해킹 협박' 8건, 아직 해킹 확인은 아님 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-28T10:31:01.078150+09:00"
+ "last_pub_at": "2026-12-28T12:05:40.338655+09:00"
 }
