@@ -360,7 +360,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1201,
+   "at": "2026-12-29T07:00:49.209908+09:00",
+   "kind": "insight",
+   "fp": "fc8f461a1813f461",
+   "refs": [
+    "news:90888929608477",
+    "url:https://www.blockmedia.co.kr/archives/1184396",
+    "news:262300397691173",
+    "url:https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
+   ],
+   "img": "d6463bebc1ec06c6985e2ddb4360c3f1",
+   "head": "속보) 비트코인, 5만달러에서 또 밀림 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-29T05:00:44.371116+09:00"
+ "last_pub_at": "2026-12-29T07:00:49.209908+09:00"
 }
