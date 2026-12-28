@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "id": 1168,
-   "at": "2026-12-25T07:00:45.573622+09:00",
-   "kind": "insight",
-   "fp": "5f70f51c2f587455",
-   "refs": [
-    "coinnesskr:243159",
-    "url:https://t.me/coinnesskr/243159",
-    "news:30450451168930",
-    "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U",
-    "news:202984738769578",
-    "url:https://news.google.com/rss/articles/CBMifEFVX3lxTE5MOHFETHhqdlFUZldobFpNYTFyRnpVSnZqc0FrSC03RlFwQS1hSGU4RFk0bVR2Y3dUVVFnbkJsZWVFZWZYN1NYaW12bkExX3ZVb3ZxaHNRQ003bXVJRmQ4Rmt0YUEyMWdwTF9UWkptWnUwWDJRSnlkbEtNVHU"
-   ],
-   "img": "1e67f3c4883890c231a4e1b73cd2e3f1",
-   "head": "ETF에서 '알트로 돈 갔다'는 말, 진짜일까 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1169,
    "at": "2026-12-25T09:00:57.169843+09:00",
    "kind": "whale",
@@ -228,7 +208,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1188,
+   "at": "2026-12-28T09:00:49.819458+09:00",
+   "kind": "liquidation",
+   "fp": "5e3761b08b7ff2bb",
+   "refs": [
+    "whaleliquidation:3345907",
+    "url:https://t.me/whaleliquidation/3345907"
+   ],
+   "img": "64525a85ce6b61a7522cc4a2b94cfabf",
+   "head": "💥 대규모 롱 청산 감지 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-28T07:00:41.023229+09:00"
+ "last_pub_at": "2026-12-28T09:00:49.819458+09:00"
 }
