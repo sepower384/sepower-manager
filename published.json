@@ -563,7 +563,34 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1217,
+   "at": "2026-12-30T08:17:04.318661+09:00",
+   "kind": "insight",
+   "fp": "e7ffd6b57c7c3e37",
+   "refs": [
+    "news:87416892536271",
+    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbUhpZVFFRnltTzdmNVRJRkdaRVMzcTZwVzN6NDZhTFdtdEFpQ05HanVLdnlQOW5teDlJb1A2Z2VRQklFbGU5OGU1Wm9qOUVCOXNiN0hFdzhzbnR2Mm1Ib2haREllVGN6",
+    "news:246686686202336",
+    "url:https://www.blockmedia.co.kr/archives/1184893",
+    "news:138110542199119",
+    "url:https://news.google.com/rss/articles/CBMiakFVX3lxTE81NWlyWjhyQ29oNTR4WkRtQXZuVlFvUVNNSllnal9sTTVTVjR2ZEtVc2RWVlE3WXdEQXJzZlBmWUxaNnJuV0JoNmVoOVF5YlhlUV9SNU9FejBEZjU1RHJGZGd0ZjlqM0tSRnc",
+    "news:33239644802703",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jSFM0MkRsUHpQNDl2Y0t3SW90RURsTXhMa1J3WVBBMkptWXB4bzBUbHJYRF9xUmNFTjBoVnN2Y2VYeEwxdU1JbWZMaFU2S2R5",
+    "news:276921939769121",
+    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9STG9zM2JHRFk2M1c1ck1FOHp1SjFuMU1xcFVnXzBqZ1k0cVBHNHdCSWE0UmQ5ZWg5TzhlMWZnWmU4UTQwUUZDUjZVQTJlcDJ4MlBnY3V5ODlfWW5kdHAyb0RCZWFreE0",
+    "news:93965701443720",
+    "url:https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVzhaVGg5UnRObGlUQ2dKV3ZBa19QMVdkSzJvdEJfb0FNM1VfM3llY04xYVZKRXV2ZFpIc0F3UlBUTEszYzlLOUNjSmU1ekdNcFZrVXdSMUVvOVdQWkpZQzdSZl9xZEFTRlY0",
+    "news:73510913954228",
+    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1V1RXRnFLVFpnWjVReGdqTVlPc19CVjFqME03NHFzd05fRUh4Q2R3ZlBtNElIUGdpUnlPb2RYa2ZiRmptQTlkUXRqdFZXX2RfdkFQaGpobV8wMWdFUEFRMDVkQWhOOVk"
+   ],
+   "img": "b7746fdad3e92b24e15777b93847582a",
+   "head": "속보) 나스닥 0.61%↓, 2만5000선 내줌 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-30T08:00:46.078342+09:00"
+ "last_pub_at": "2026-12-30T08:17:04.318661+09:00"
 }
