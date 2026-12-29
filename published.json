@@ -506,7 +506,24 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1211,
+   "at": "2026-12-29T23:30:38.932461+09:00",
+   "kind": "insight",
+   "fp": "696ffe73fbd3b2b1",
+   "refs": [
+    "coinnesskr:243478",
+    "url:https://t.me/coinnesskr/243478",
+    "news:50973089633669",
+    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hVmltaFZfc2djVVlvN3dETFZFWnpFc1hvaktjb2R5LTJPMXFxMVE1eGY0a0FlbGNkUno0bFBMVWo2LXVSTXVScWlqRTZ6bmphbVdYcGlTVHHSAV5BVV95cUxPVDNUN3N0V1pMTWQxbnd1b3daWl9PZ2FjRjgyWGxNbmVYMDJLWTNaVU9UYUhuWkl1R2pYU1hvbW5Gdk1tRHpWV2RXMS01cnB6S0pNbWVRelRsbmRyNUR3"
+   ],
+   "img": "3037562512a9bdf43537e78c992ba05b",
+   "head": "클래리티법, 늦어지는 게 끝이 아닐 수 있음 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-29T21:30:43.281393+09:00"
+ "last_pub_at": "2026-12-29T23:30:38.932461+09:00"
 }
