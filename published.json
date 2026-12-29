@@ -426,7 +426,24 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1206,
+   "at": "2026-12-29T14:30:38.456526+09:00",
+   "kind": "insight",
+   "fp": "45f503110770acfa",
+   "refs": [
+    "coinnesskr:243430",
+    "url:https://t.me/coinnesskr/243430",
+    "news:265458211629886",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NS0NwZjVYckZPV0MwUFhyRExvU0hNaVlwVGp5Z21TR0FiUHpGNmRicl9ET19vS1lsZFdEdkI2ckF4WG5MVHRrSHAzUU9UNzhX"
+   ],
+   "img": "cc59d74c73e3df83cdcc4df88b6ed2a4",
+   "head": "📍공정위, 코인 유동성공급자(LP) 허용 추진 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-29T12:30:40.403165+09:00"
+ "last_pub_at": "2026-12-29T14:30:38.456526+09:00"
 }
