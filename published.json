@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1177,
-   "at": "2026-12-27T04:04:18.271811+09:00",
-   "kind": "whale",
-   "fp": "f2ce548d004614a7",
-   "refs": [
-    "whalealertkorean:179474",
-    "url:https://t.me/whalealertkorean/179474"
-   ],
-   "img": "f20c154e4a41207207c7e71958beb4dc",
-   "head": "🐋 고래 대량 이동 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1178,
    "at": "2026-12-27T06:00:46.748188+09:00",
    "kind": "liquidation",
@@ -538,7 +523,27 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1213,
+   "at": "2026-12-30T04:04:30.983701+09:00",
+   "kind": "insight",
+   "fp": "0cf6cdd85e3a7f51",
+   "refs": [
+    "news:48525914000390",
+    "url:https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
+    "news:64468134691436",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIcHcxVklsck9YREplZVpfOFpQOWlGc0N3NXZ0Umg2YnNHSlZ4NGVQQWluMDZPTzJub29QbV82dkZ0OEwxdk40TlE5RkJHWENQ",
+    "coinnesskr:243507",
+    "url:https://t.me/coinnesskr/243507"
+   ],
+   "img": "cbb77f21185446677ccf0faf892e7891",
+   "head": "비트코인 ETF 3일 연속 순유입, 근데 두 곳이 다 끌고 감 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-30T02:04:42.789014+09:00"
+ "last_pub_at": "2026-12-30T04:04:30.983701+09:00"
 }
