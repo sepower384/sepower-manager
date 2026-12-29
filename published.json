@@ -543,7 +543,27 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1215,
+   "at": "2026-12-30T08:00:46.078342+09:00",
+   "kind": "insight",
+   "fp": "10e3232086120a1d",
+   "refs": [
+    "news:183875043766534",
+    "url:https://www.blockmedia.co.kr/archives/1184873",
+    "news:263409061735992",
+    "url:https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaWcxWk5YREV1UVZwM1F4anV5Y1RQU3RwYjNOTGlBV2xKaEZHalJPYU1SYjVNbXkzMFdUY21pLTl2dWdBeUVVSk1nYndJMl91RkNRclktVDJOeTJaenF1V0U3VUZLZ3VyU3JldFlDakxhcDRJZFE",
+    "news:220359326995631",
+    "url:https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFd3dUQ0WUI2dkNiaHpuYWFnMkROUzB2MkNjbWZuTFFhTjdpWUFqWjY4cmpycEJnWUxtMHVHZHVnMjB4OUw3MlhGUG1vZG0yMTM1cWxRdkFUM2p3UzRKa1NlOHBUT2tpYk1EMExvYkhVVDhlRExiZko1dU9Jck5MdGtUREpHckU"
+   ],
+   "img": "d61eba87dc1308c8427614479c63aeb5",
+   "head": "미 법원, 코인베이스·칼시 '주식 무기한선물'에 제동 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-30T06:04:53.983008+09:00"
+ "last_pub_at": "2026-12-30T08:00:46.078342+09:00"
 }
