@@ -636,7 +636,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1221,
+   "at": "2026-12-30T16:04:55.099888+09:00",
+   "kind": "insight",
+   "fp": "d0ae2a8641e70729",
+   "refs": [
+    "coinnesskr:243590",
+    "url:https://t.me/coinnesskr/243590",
+    "news:51855255645067",
+    "url:https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zbElJMlViYUhfakNUN0dOclBiRmFrWjJ4ZTVuTlNFUklUb3BkNXJUcVo0WHN1UmpLaGpOVHlSVGh0VWVCU0RNZHlCc2xhTmtSMnZDc3k4M3ByeEtGSWdFcmtfUjUwZ9IBakFVX3lxTE5mWlMteVZXSDVhbWpSRG1neVpENVlUT0pLVEFsaWlvMUh3cVZjaHlBS2otRjA1RjZtTHhqTWtrWTdDdGRaUWp2Wm1Xc2laUjRxUHNER1ZFbl95YkFLbl9iRk9kU3gwcUNrWmc"
+   ],
+   "img": "c3dc8142f39a153fc68d507ed9b9294f",
+   "head": "비텐서(TAO) 해킹 의심, 원본보다 랩핑 토큰이 훨씬 크게 깨짐 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-30T14:04:39.868968+09:00"
+ "last_pub_at": "2026-12-30T16:04:55.099888+09:00"
 }
