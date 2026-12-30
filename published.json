@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1186,
-   "at": "2026-12-28T05:00:46.656996+09:00",
-   "kind": "insight",
-   "fp": "b2a544b64718a41f",
-   "refs": [
-    "news:240332752158180",
-    "url:https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial"
-   ],
-   "img": "646f5eb78193eb51ac466b228d2fe45e",
-   "head": "속보) 한은, 예금토큰 2차 실험 내년 2월로 잡음 ",
-   "chats": [
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1187,
    "at": "2026-12-28T07:00:41.023229+09:00",
    "kind": "whale",
@@ -628,7 +613,23 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1227,
+   "at": "2026-12-31T05:30:43.745711+09:00",
+   "kind": "insight",
+   "fp": "913f245af69db0f5",
+   "refs": [
+    "coinnesskr:243636",
+    "url:https://t.me/coinnesskr/243636"
+   ],
+   "img": "f83daf2f010c49372c8b9d1d32c00b1b",
+   "head": "양자컴 대비가 이더리움 스테이킹까지 건드리기 시작함 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-31T04:04:53.746203+09:00"
+ "last_pub_at": "2026-12-31T05:30:43.745711+09:00"
 }
