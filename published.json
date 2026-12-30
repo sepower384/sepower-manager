@@ -1,36 +1,6 @@
 {
  "posts": [
   {
-   "id": 1179,
-   "at": "2026-12-27T18:04:52.136240+09:00",
-   "kind": "insight",
-   "fp": "8d4d14856bfc8fb4",
-   "refs": [
-    "news:197404629138204",
-    "url:https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYm1zb2NxdHlYckQwdllZU1MyMl9QNjh6RWtGUmpCdzJjQkxJZFF3bDdaM1ljQU1Ib0d0S29jdE9PdDM3RS1aWHVkQzlMTlpSQU45c3l5ZldXUjc0VzlJcjFYWHRnMzk4VVlyYjhiWTJoc0VLM0E",
-    "news:178685243715721",
-    "url:https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcGs3V3g5UDYxMXYxbTJKTnBvZ3dYOEQxdm1rOU5ERks2SUZZLXhqcms1alNla204ejg5YmlMcEsxWHYtMkxJaGNiMmZBQXVyTlBLTzFDNjJHWS1GUmlueXp3YlB4YVE5ZmpkSkNiRjVER00"
-   ],
-   "img": "179138a72b0fe085a0abffb6983cdf55",
-   "head": "CLARITY는 멈췄는데 SEC·CFTC는 규칙을 쓰는 중 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1180,
-   "at": "2026-12-27T19:30:56.579145+09:00",
-   "kind": "brief",
-   "fp": "2bb038c2c156874c",
-   "refs": [],
-   "img": "060ee2afddebe0c2266d7c6cf0bf87c4",
-   "head": "☀️ 12/27(일) 아침 체크포인트 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1181,
    "at": "2026-12-27T21:00:47.611473+09:00",
    "kind": "liquidation",
@@ -654,7 +624,22 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1222,
+   "at": "2026-12-30T20:04:28.445805+09:00",
+   "kind": "insight",
+   "fp": "ca306ca2f0d8991b",
+   "refs": [
+    "coinnesskr:243597",
+    "url:https://t.me/coinnesskr/243597"
+   ],
+   "img": "04a189be5a29823e5c631c2da29d69d4",
+   "head": "고래가 11.7만 BTC 담았다? 진짜 산 걸까 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-30T16:04:55.099888+09:00"
+ "last_pub_at": "2026-12-30T20:04:28.445805+09:00"
 }
