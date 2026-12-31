@@ -1,23 +1,6 @@
 {
  "posts": [
   {
-   "id": 1193,
-   "at": "2026-12-28T16:04:59.683037+09:00",
-   "kind": "insight",
-   "fp": "0c527b0aecf9e8ce",
-   "refs": [
-    "coinnesskr:243317",
-    "url:https://t.me/coinnesskr/243317",
-    "news:125950373138540",
-    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTFBBM3BQWFo2anB5X0E3dm5GM1NmQ3F6YlJHaWxRTXkzWEdaNnQ0WDg5Q3Z6OGk3Wm92ZmRUTE9xRGFsRlRLc1lfcnZJYzZQUXBJV0lKbWpKd0x4RGxZVE4zZUtoWm9pTVJEc1lqSFZB"
-   ],
-   "img": "af79f9b4c94051fce0a4ce4be957976a",
-   "head": "마운트곡스 3만4358 BTC 이동, 아직 '매도'는 아님 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1194,
    "at": "2026-12-28T18:04:38.767788+09:00",
    "kind": "insight",
@@ -676,7 +659,22 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1234,
+   "at": "2026-12-31T18:04:28.956356+09:00",
+   "kind": "insight",
+   "fp": "abb3096627a9f652",
+   "refs": [
+    "news:103102876121444",
+    "url:https://www.blockmedia.co.kr/archives/1185608"
+   ],
+   "img": "5225ffbfd7e9ba0c2e761a6c89c62cf4",
+   "head": "선물은 시큰둥한데 BTC 현물은 버팀 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-31T16:04:48.323581+09:00"
+ "last_pub_at": "2026-12-31T18:04:28.956356+09:00"
 }
