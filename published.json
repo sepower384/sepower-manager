@@ -1,47 +1,6 @@
 {
  "posts": [
   {
-   "id": 1197,
-   "at": "2026-12-29T00:04:57.463308+09:00",
-   "kind": "whale",
-   "fp": "d7e8eeb1694635ea",
-   "refs": [
-    "whalealertkorean:179554",
-    "url:https://t.me/whalealertkorean/179554"
-   ],
-   "img": "6bd798a275a7072f907d0196a88caf9b",
-   "head": "🐋 고래 거래소 입금 포착 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1198,
-   "at": "2026-12-29T01:30:43.095420+09:00",
-   "kind": "insight",
-   "fp": "483773fa52992ab6",
-   "refs": [
-    "news:126501136150557",
-    "url:https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
-    "coinnesskr:243362",
-    "url:https://t.me/coinnesskr/243362",
-    "coinnesskr:243369",
-    "url:https://t.me/coinnesskr/243369",
-    "news:108159268366149",
-    "url:https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lUHhHeEZ4eU40N1ByNUdySG1xWE9VaC1lT1dLRk15VjMzY2Yza05QNHowWVVxUUx2eXY0Z19IeHhvbks0dHZnVjl3",
-    "news:201193801490832",
-    "url:https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yeURqRllZRDVvbmgtdGY5dGdQbnJKWWFsMkFnQXI1RlFISDg5ck5EWFRGMmVLZnBkMU5Ta2ZiZVllNXhycWR0TGRVX3c",
-    "news:55148846778337",
-    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BV3ZocnRFSllwWVFLSERiSWtsUWhDYzRJVGR2VzJBV0pFWUV5WUFKNWFDYWx0c1dqNHVERjM4QmJnZkw5YURSU0VOcFdDUVF0eTM1T0l3a0w"
-   ],
-   "img": "7c384bf107a9e48f443a3d019a3b2b1f",
-   "head": "유가 얘기 아니고, 이번엔 '최대 매수자의 지갑이 어디로 향했나' 얘기임 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1199,
    "at": "2026-12-29T03:00:48.394808+09:00",
    "kind": "insight",
@@ -680,7 +639,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1238,
+   "at": "2027-01-01T01:33:45.235221+09:00",
+   "kind": "liquidation",
+   "fp": "c55b55b9c1b308f6",
+   "refs": [
+    "whaleliquidation:3359413",
+    "url:https://t.me/whaleliquidation/3359413"
+   ],
+   "img": "3e2a35934790950db764d6672dfca86c",
+   "head": "💥 대규모 숏 청산 감지 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T00:04:46.674510+09:00"
+ "last_pub_at": "2027-01-01T01:33:45.235221+09:00"
 }
