@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1188,
-   "at": "2026-12-28T09:00:49.819458+09:00",
-   "kind": "liquidation",
-   "fp": "5e3761b08b7ff2bb",
-   "refs": [
-    "whaleliquidation:3345907",
-    "url:https://t.me/whaleliquidation/3345907"
-   ],
-   "img": "64525a85ce6b61a7522cc4a2b94cfabf",
-   "head": "💥 대규모 롱 청산 감지 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1190,
    "at": "2026-12-28T10:31:01.078150+09:00",
    "kind": "brief",
@@ -629,7 +614,42 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1229,
+   "at": "2026-12-31T09:00:52.584475+09:00",
+   "kind": "insight",
+   "fp": "b5d5f349d0b2e092",
+   "refs": [
+    "news:278621523080137",
+    "url:https://www.blockmedia.co.kr/archives/1185397",
+    "coinnesskr:243657",
+    "url:https://t.me/coinnesskr/243657",
+    "news:266432438537556",
+    "url:https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1hEdWV4MzVua1FDUk5fNDBfLWVZSUF3LVZnVTBoN1RIY1I5bmxtRzduMTJaRnNYZ2hlTlBnY3RMdnNjVktNM2Nna09RVEp2X2ZIb2h1VmwyUmtrR1BoZWpGOTRZLWtGdkg2cnhPdzZLcFJPOVgtNUVMQkdDTGJPeQ",
+    "news:119323500637378",
+    "url:https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWVo0bTc1WVBjWG0yeWJxSFVRbjNJVDA3ZTlhZTk1a1B4WXQ5VXpmbmJNREVOZm8xVUpiWmRLUmFMR05RUV9UaXZOMFZ3SUtVa1U0cGdGTzY1c0NINkJWbA",
+    "news:234852655750233",
+    "url:https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show",
+    "news:254927176973492",
+    "url:https://news.google.com/rss/articles/CBMiXEFVX3lxTE5icnRKQWE1MVJYcHVKcjBadXZYYk5IVlgwSTdoNXFUVG5jV1ZHV1hwR0hwZHN6NF9heG1VTmNXUS1oeGxTMEZtWFFfSDVJbmRSZUNCQlBBSENSV0xz",
+    "news:21826556903713",
+    "url:https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
+    "news:266949205307431",
+    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE1CR0tQdXMwcGdDclRDd1FvZmdZd0xCSFRBeE9qQU5NMklHMWFaSzdzZFdCa3l5enpRZnZ1LWpacTZoU0Q2U0pSNnVabi1kZ21SNjFyMEFqdzdOV2xGZ3pzMUxlY2wwMnd2dVZNZkZB",
+    "news:137584305146312",
+    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oSXhCZDhRRjBVMjJEbGJUMHRBZTJGTENoSUpjeVlGQUxmVklLN1ZmSFRzbUhKUk9raHdMSG1uYnlHaU9vZmliNi04eFVZOUE2VExYZTJtYlXSAV5BVV95cUxNS0JoRDd0YkZVZ1QyeGtPa3RZdG5JVXRvekJQdGY3OUozc1Rna3dvRUNHV3ZienJkN0F5VGtZX0pBajNiellzOUhJckRZSWJQWnEyaFZWVTZxXzZjbkJR",
+    "news:133688914964010",
+    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbWRTaTBiM1ctUHhUNmJkclhNVng0ekdyV1NObHdxbnQxY3ZGeUE3eVBtV285bUtITmFXUWlXUWVkV2xrc1UtMWoxVUZzcHVMeFRpdnFfQVBDWmV2OTZPQ081RjRNNFU",
+    "news:213719238219259",
+    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5RGphRVZzUG1qZ2NOTlVodGItcTRodUFRQ0ZFdWptZ1Eza2Q3SkZMMmRILTh5MkFkWk9ORTVHX1FNOHh5Wm12a0tQQUVLRU5BbVVPV19hZVk"
+   ],
+   "img": "90515ab1acf91b2d4691dcf4ed642c34",
+   "head": "속보) 연준 의사록, 거의 전원 \"추가 금리 인상 적절\" ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-31T07:30:41.866532+09:00"
+ "last_pub_at": "2026-12-31T09:00:52.584475+09:00"
 }
