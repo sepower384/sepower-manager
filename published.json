@@ -652,7 +652,31 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1233,
+   "at": "2026-12-31T16:04:48.323581+09:00",
+   "kind": "insight",
+   "fp": "0ae7ee459e08f42e",
+   "refs": [
+    "coinnesskr:243708",
+    "url:https://t.me/coinnesskr/243708",
+    "news:54008033262146",
+    "url:https://news.google.com/rss/articles/CBMic0FVX3lxTFBUYUtXeXdRZ1VYYUhKMmd0enM1RkJkbzZKQXJDaDdJTkQtbFRZTGRJVzlvMFhZU2pYT3F1RFBYVFowcnNSU0FkVTl5bU5USmFyby1Ed2JqMzFkLUFWalZCTTY5cXdqd2NSLXFBaTJSSWdZYTA",
+    "news:105059591819902",
+    "url:https://news.google.com/rss/articles/CBMidkFVX3lxTE9yRE5RMDFOQ0xVa0VOMmpiYkpWMWNEVTZwcTQzbnM4M3FNX08wMng4bl9fWlRsenVmUnlGN0Vuc1o2QTZRRjhiVnJpS1JHczJxYUU0ZHZ2VFFBa2JsSTdiWTJpZ05qazNncUNyUlhwdWVHTmpjUmc",
+    "news:555341512095",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YMnY1S3lLc3ppME5kWGtRY2t2bnV5TmRPeDlpNlVGaS00c1Z0SWw5bk1LVE1rV04yTFdYcHRUaUhVcGc2QmlraWN6cUJRdU5B",
+    "news:178628359134898",
+    "url:https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jZzU0QU9hTndhRWdiby1SUE1WZTZuMjU5UVlZSzhTNE43V0ZuM29tWXp3c2dYU0xJTGJxc25BRUdtOE1iOHhjOS1pSFJTZ21VSDR2NkFXZXBtWHR0dmpMcNIBZkFVX3lxTFBEVmFjNGNwQ3dTZy0xZHJWeThVa1FDa1VDdG1qZGpkb3ZycVp1Uk1MRHFmdTdaOFBDTTdLdnM0ZkdycE9ZMUJ2ZGl5LWxWQjZVenhwZ0NWUmdoVndudWFBRUpjclFIUQ"
+   ],
+   "img": "d3174d6da284caf55ef95f19da2fcd0c",
+   "head": "이더 ETF 다시 순유입인데, 블랙록 안에선 돈이 갈렸음 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2026-12-31T14:30:36.641279+09:00"
+ "last_pub_at": "2026-12-31T16:04:48.323581+09:00"
 }
