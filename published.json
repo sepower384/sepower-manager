@@ -654,7 +654,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1242,
+   "at": "2027-01-01T06:30:38.999256+09:00",
+   "kind": "insight",
+   "fp": "1d59910558df26e5",
+   "refs": [
+    "news:241164935285069",
+    "url:https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+    "news:34713684980594",
+    "url:https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YelpvcTdxY0V4RlBzUmg5b29wYVNnclo3NDVsUGRnV3BhRjFoUzhHM0ZqeVFYRjJaUTdOQzh1NURKWmZiVmJ6aHFDck5EdTF1Yi1uaHJyUmtvczd5a0NIV9IBZkFVX3lxTFBVcjlCa01aNWY2VDFVZElvUF9CSWllZF84bFdNckpSd2JLVEdNcW9EbnQxdHNTdEtGM0NGM2l1cTZCUDBzRUI2ejhDaVZPT1hIOGRITXh5Vkl4SHIzbDdWcmwzWXRkdw"
+   ],
+   "img": "ad558e7d287173e1c64ee64e1bbfff51",
+   "head": "이더리움 RWA 전송 점유율, 80% → 14% ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T05:00:46.443881+09:00"
+ "last_pub_at": "2027-01-01T06:30:38.999256+09:00"
 }
