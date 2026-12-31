@@ -1,24 +1,6 @@
 {
  "posts": [
   {
-   "id": 1201,
-   "at": "2026-12-29T07:00:49.209908+09:00",
-   "kind": "insight",
-   "fp": "fc8f461a1813f461",
-   "refs": [
-    "news:90888929608477",
-    "url:https://www.blockmedia.co.kr/archives/1184396",
-    "news:262300397691173",
-    "url:https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
-   ],
-   "img": "d6463bebc1ec06c6985e2ddb4360c3f1",
-   "head": "속보) 비트코인, 5만달러에서 또 밀림 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1202,
    "at": "2026-12-29T09:01:10.911299+09:00",
    "kind": "whale",
@@ -672,7 +654,22 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1243,
+   "at": "2027-01-01T08:05:10.382149+09:00",
+   "kind": "insight",
+   "fp": "1b7759229b181548",
+   "refs": [
+    "news:19211018627062",
+    "url:https://thedefiant.io/news/markets/bitcoin-falls-44-in-2026-while-the-s-p-500-gains-6"
+   ],
+   "img": "a6e2d3eece51fc81d8abd28c95661dd8",
+   "head": "S&P는 6% 오를 때 BTC는 44% 빠짐. 뭐가 갈랐을까? ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T06:30:38.999256+09:00"
+ "last_pub_at": "2027-01-01T08:05:10.382149+09:00"
 }
