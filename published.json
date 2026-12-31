@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "id": 1192,
-   "at": "2026-12-28T14:04:34.163060+09:00",
-   "kind": "insight",
-   "fp": "404edf646eb12868",
-   "refs": [
-    "news:268010526437423",
-    "url:https://www.digitalasset.works/news/articleView.html"
-   ],
-   "img": "740b388ba62b39243d4e1957a08d078f",
-   "head": "양자 대비 비트코인, 보안 올리면 끝? 생각보다 복잡함 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1193,
    "at": "2026-12-28T16:04:59.683037+09:00",
    "kind": "insight",
@@ -646,7 +631,28 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1232,
+   "at": "2026-12-31T14:30:36.641279+09:00",
+   "kind": "insight",
+   "fp": "76741b2733dbc0b6",
+   "refs": [
+    "news:28558790230081",
+    "url:https://www.blockmedia.co.kr/archives/1185523",
+    "coinnesskr:243700",
+    "url:https://t.me/coinnesskr/243700",
+    "news:75290814210048",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE11QmpqS01vTlR5WlREaVJWWDF3UW83ZnctZ0lxUmxkaFJnVTViYlVtdnppS2dSZUlYODlxSEdlcnZBMF9wckdDRTlPTmRNd1dB",
+    "news:53275248818304",
+    "url:https://news.google.com/rss/articles/CBMifEFVX3lxTE9wUUNtYUZ3RmhIajJxTW96U0ozcFdNbml4LWN6aElyY0NHN19acFRzNVYyWE5ZNnlnSkZEUklZRUpRQnZWdVY2ZlpBYTRKZVJId2t1b2RJRElKOXdtZWQya1E0R0diYzNDSGFLWHVpd253a0Rfd0o2N0dFeC0"
+   ],
+   "img": "296ac6848dcdb43a096899e72202c0f6",
+   "head": "연준은 맵다는데 5만1000달러 돌파, 강세장 복귀라기엔 아직임 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2026-12-31T12:30:40.715112+09:00"
+ "last_pub_at": "2026-12-31T14:30:36.641279+09:00"
 }
