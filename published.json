@@ -1,23 +1,6 @@
 {
  "posts": [
   {
-   "id": 1206,
-   "at": "2026-12-29T14:30:38.456526+09:00",
-   "kind": "insight",
-   "fp": "45f503110770acfa",
-   "refs": [
-    "coinnesskr:243430",
-    "url:https://t.me/coinnesskr/243430",
-    "news:265458211629886",
-    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NS0NwZjVYckZPV0MwUFhyRExvU0hNaVlwVGp5Z21TR0FiUHpGNmRicl9ET19vS1lsZFdEdkI2ckF4WG5MVHRrSHAzUU9UNzhX"
-   ],
-   "img": "cc59d74c73e3df83cdcc4df88b6ed2a4",
-   "head": "📍공정위, 코인 유동성공급자(LP) 허용 추진 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1207,
    "at": "2026-12-29T16:30:38.748779+09:00",
    "kind": "insight",
@@ -681,7 +664,23 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1248,
+   "at": "2027-01-01T16:04:42.325056+09:00",
+   "kind": "insight",
+   "fp": "7756d27b61219bcd",
+   "refs": [
+    "news:201342006777955",
+    "url:https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkMmF3aGhtS3dlVVdRR2ROaERaVzFtZlpkM3hXekZLSms3Mk1OTWFSU3RFTG1NOFQ1YktSR1A2WjJLRDkwcnUxMFN5NW8xdUhrQjloc29DTV9xeC1wV1JzRUFpSDJVdw"
+   ],
+   "img": "1d7cc0eed1b33143160f817c24a45b61",
+   "head": "속보) 가상자산 과세 2년 밀렸는데, 거래정보 제출은 그대로 시작 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T14:30:33.117697+09:00"
+ "last_pub_at": "2027-01-01T16:04:42.325056+09:00"
 }
