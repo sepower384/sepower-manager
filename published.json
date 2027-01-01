@@ -1,24 +1,6 @@
 {
  "posts": [
   {
-   "id": 1205,
-   "at": "2026-12-29T12:30:40.403165+09:00",
-   "kind": "insight",
-   "fp": "280e65dcd736ed4f",
-   "refs": [
-    "coinnesskr:243406",
-    "url:https://t.me/coinnesskr/243406",
-    "news:210884606577578",
-    "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFNoSHR2RS1CM19VM3BJWGJzWUQySld3TkJuX2lDbUtlYVBZeFZySjlUVDNwcGtfYmVLeDBnZ0V5NXBJNDJPeWVqbTlfSE9HOExtaHIyWUFKWWNQckw2Y3g3NVFUdUh6SmJMQmc1cjFaaFkza2tfSjVlX2k4U0NuX2cyT3lEZlhBWjhha3diN0t0Wk0"
-   ],
-   "img": "a3d08a060a2c60ad36f6a5e46d2ba706",
-   "head": "아베, 위험한 스테이킹 담보 대출 정리에 나섬 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1206,
    "at": "2026-12-29T14:30:38.456526+09:00",
    "kind": "insight",
@@ -669,7 +651,22 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1246,
+   "at": "2027-01-01T13:00:40.101956+09:00",
+   "kind": "insight",
+   "fp": "c5bab46c42d2e115",
+   "refs": [
+    "coinnesskr:243802",
+    "url:https://t.me/coinnesskr/243802"
+   ],
+   "img": "dfb18d5331c6137d203ddb05de1cef84",
+   "head": "비트마인, 1년 손실 63억 달러보다 볼 게 있음 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T11:30:37.576465+09:00"
+ "last_pub_at": "2027-01-01T13:00:40.101956+09:00"
 }
