@@ -1,23 +1,6 @@
 {
  "posts": [
   {
-   "id": 1211,
-   "at": "2026-12-29T23:30:38.932461+09:00",
-   "kind": "insight",
-   "fp": "696ffe73fbd3b2b1",
-   "refs": [
-    "coinnesskr:243478",
-    "url:https://t.me/coinnesskr/243478",
-    "news:50973089633669",
-    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hVmltaFZfc2djVVlvN3dETFZFWnpFc1hvaktjb2R5LTJPMXFxMVE1eGY0a0FlbGNkUno0bFBMVWo2LXVSTXVScWlqRTZ6bmphbVdYcGlTVHHSAV5BVV95cUxPVDNUN3N0V1pMTWQxbnd1b3daWl9PZ2FjRjgyWGxNbmVYMDJLWTNaVU9UYUhuWkl1R2pYU1hvbW5Gdk1tRHpWV2RXMS01cnB6S0pNbWVRelRsbmRyNUR3"
-   ],
-   "img": "3037562512a9bdf43537e78c992ba05b",
-   "head": "클래리티법, 늦어지는 게 끝이 아닐 수 있음 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1212,
    "at": "2026-12-30T02:04:42.789014+09:00",
    "kind": "whale",
@@ -665,7 +648,22 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1252,
+   "at": "2027-01-01T23:30:56.206139+09:00",
+   "kind": "insight",
+   "fp": "606e2cb931ddd837",
+   "refs": [
+    "coinnesskr:243827",
+    "url:https://t.me/coinnesskr/243827"
+   ],
+   "img": "ad01bedae6a68ed4d3cee9a7a68e3394",
+   "head": "스테이블코인, 올해는 '얼마 찍혔나'보다 '얼마 쓰였나' ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T22:00:46.709532+09:00"
+ "last_pub_at": "2027-01-01T23:30:56.206139+09:00"
 }
