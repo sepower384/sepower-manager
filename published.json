@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "id": 1213,
-   "at": "2026-12-30T04:04:30.983701+09:00",
-   "kind": "insight",
-   "fp": "0cf6cdd85e3a7f51",
-   "refs": [
-    "news:48525914000390",
-    "url:https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
-    "news:64468134691436",
-    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIcHcxVklsck9YREplZVpfOFpQOWlGc0N3NXZ0Umg2YnNHSlZ4NGVQQWluMDZPTzJub29QbV82dkZ0OEwxdk40TlE5RkJHWENQ",
-    "coinnesskr:243507",
-    "url:https://t.me/coinnesskr/243507"
-   ],
-   "img": "cbb77f21185446677ccf0faf892e7891",
-   "head": "비트코인 ETF 3일 연속 순유입, 근데 두 곳이 다 끌고 감 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1214,
    "at": "2026-12-30T06:04:53.983008+09:00",
    "kind": "whale",
@@ -700,7 +680,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1256,
+   "at": "2027-01-02T05:03:44.639024+09:00",
+   "kind": "whale",
+   "fp": "8cb0ef91454e983c",
+   "refs": [
+    "whalealertkorean:179949",
+    "url:https://t.me/whalealertkorean/179949"
+   ],
+   "img": "ffea1036f757802e44694b540d6dfeac",
+   "head": "🐋 고래 거래소 출금 포착 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-02T03:33:48.774476+09:00"
+ "last_pub_at": "2027-01-02T05:03:44.639024+09:00"
 }
