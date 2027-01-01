@@ -1,36 +1,6 @@
 {
  "posts": [
   {
-   "id": 1207,
-   "at": "2026-12-29T16:30:38.748779+09:00",
-   "kind": "insight",
-   "fp": "1f800f855b902427",
-   "refs": [
-    "news:169791428772597",
-    "url:https://www.blockmedia.co.kr/archives/1184561"
-   ],
-   "img": "1fb2d1b6b34a87f9cb4ca450b0c7e297",
-   "head": "30일간 스테이킹 ETH 24만4000개 순감소, 그럼 다 팔리는 걸까? ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
-   "id": 1208,
-   "at": "2026-12-29T18:04:44.545390+09:00",
-   "kind": "liquidation",
-   "fp": "520e85803ae00344",
-   "refs": [
-    "whaleliquidation:3350588",
-    "url:https://t.me/whaleliquidation/3350588"
-   ],
-   "img": "289d9363b4f4d2af5682c9eb04d1347d",
-   "head": "💥 대규모 롱 청산 감지 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1209,
    "at": "2026-12-29T20:00:48.384064+09:00",
    "kind": "insight",
@@ -680,7 +650,24 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1249,
+   "at": "2027-01-01T18:04:45.280660+09:00",
+   "kind": "insight",
+   "fp": "ad471c389a3ec061",
+   "refs": [
+    "coinnesskr:243819",
+    "url:https://t.me/coinnesskr/243819",
+    "news:56638410695129",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE41ak5qaXp3c2twZjdPai1janQyUFkyY05YWjFQUzhkeHlaNjZkR0I2eUxscnV4NE4zZ3Y1YnFDWUVKa2dKNEdnTElQTm1sWXRa"
+   ],
+   "img": "6771e9a738cf1855974830ea1a58149d",
+   "head": "BTC 4개 중 3개가 손실, 바닥일까 매물일까? ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-01T16:04:42.325056+09:00"
+ "last_pub_at": "2027-01-01T18:04:45.280660+09:00"
 }
