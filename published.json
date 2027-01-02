@@ -674,7 +674,25 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1263,
+   "at": "2027-01-02T18:30:36.076865+09:00",
+   "kind": "insight",
+   "fp": "053c7abf4d00f5a7",
+   "refs": [
+    "news:172645795495942",
+    "url:https://thedefiant.io/news/markets/arthur-hayes-says-he-sold-portfolio-and-will-hold-t-bills",
+    "news:244338953239034",
+    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE40Vm90LUtyY2tWX2Z6eEpWZi1tVXZ2ellVNGk3M2JMTGJqVmJ3a2hIM0k2VHY5bktLNDh0ZzJveHpvMFYtVksyc0VVRFE1NWdiVEVhcUJRWHJqWVo2M2xrUUJmTzBOX2lodGpJSlhn"
+   ],
+   "img": "08ed8f1ae8a6baf0fea40b99f0ae56a8",
+   "head": "AH 3주 만에 포지션 뒤집은 이유가 뭘까 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2027-01-02T16:30:34.217211+09:00"
+ "last_pub_at": "2027-01-02T18:30:36.076865+09:00"
 }
