@@ -692,7 +692,22 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1265,
+   "at": "2027-01-02T22:00:39.458337+09:00",
+   "kind": "insight",
+   "fp": "3598fbafb0ea323f",
+   "refs": [
+    "news:231423791421175",
+    "url:https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lREhzUEN2aEZoVHZieG9VdHNkQ1hSTzNMQ3Vhb285ajR4Qk4wYTg0dlZjbzhVNENrWGJVSXRia09iaV9BcFdDSVlWLUVNWVEtM2lVRUk5aFZXXy02ZS0zRtIBZkFVX3lxTFBaU1Brc3JxNjNpUEJrRDRELWlzRE5Ca3RMbThWSmtQTDhMd0QtTE5lVE5MNUZiMUlZSGg4YURYNnVmTDhzVnNDT0g3NnRjUVgxd2xFd0VjeGxHQmRaS0tRUWtpRUlqUQ"
+   ],
+   "img": "a51549462095be2b0820f014d7c76f90",
+   "head": "채굴업체, 캐도 남는 게 있나 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-02T20:04:37.671574+09:00"
+ "last_pub_at": "2027-01-02T22:00:39.458337+09:00"
 }
