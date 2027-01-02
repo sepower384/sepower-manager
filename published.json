@@ -1,53 +1,6 @@
 {
  "posts": [
   {
-   "id": 1215,
-   "at": "2026-12-30T08:00:46.078342+09:00",
-   "kind": "insight",
-   "fp": "10e3232086120a1d",
-   "refs": [
-    "news:183875043766534",
-    "url:https://www.blockmedia.co.kr/archives/1184873",
-    "news:263409061735992",
-    "url:https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaWcxWk5YREV1UVZwM1F4anV5Y1RQU3RwYjNOTGlBV2xKaEZHalJPYU1SYjVNbXkzMFdUY21pLTl2dWdBeUVVSk1nYndJMl91RkNRclktVDJOeTJaenF1V0U3VUZLZ3VyU3JldFlDakxhcDRJZFE",
-    "news:220359326995631",
-    "url:https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFd3dUQ0WUI2dkNiaHpuYWFnMkROUzB2MkNjbWZuTFFhTjdpWUFqWjY4cmpycEJnWUxtMHVHZHVnMjB4OUw3MlhGUG1vZG0yMTM1cWxRdkFUM2p3UzRKa1NlOHBUT2tpYk1EMExvYkhVVDhlRExiZko1dU9Jck5MdGtUREpHckU"
-   ],
-   "img": "d61eba87dc1308c8427614479c63aeb5",
-   "head": "미 법원, 코인베이스·칼시 '주식 무기한선물'에 제동 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
-   "id": 1217,
-   "at": "2026-12-30T08:17:04.318661+09:00",
-   "kind": "insight",
-   "fp": "e7ffd6b57c7c3e37",
-   "refs": [
-    "news:87416892536271",
-    "url:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbUhpZVFFRnltTzdmNVRJRkdaRVMzcTZwVzN6NDZhTFdtdEFpQ05HanVLdnlQOW5teDlJb1A2Z2VRQklFbGU5OGU1Wm9qOUVCOXNiN0hFdzhzbnR2Mm1Ib2haREllVGN6",
-    "news:246686686202336",
-    "url:https://www.blockmedia.co.kr/archives/1184893",
-    "news:138110542199119",
-    "url:https://news.google.com/rss/articles/CBMiakFVX3lxTE81NWlyWjhyQ29oNTR4WkRtQXZuVlFvUVNNSllnal9sTTVTVjR2ZEtVc2RWVlE3WXdEQXJzZlBmWUxaNnJuV0JoNmVoOVF5YlhlUV9SNU9FejBEZjU1RHJGZGd0ZjlqM0tSRnc",
-    "news:33239644802703",
-    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jSFM0MkRsUHpQNDl2Y0t3SW90RURsTXhMa1J3WVBBMkptWXB4bzBUbHJYRF9xUmNFTjBoVnN2Y2VYeEwxdU1JbWZMaFU2S2R5",
-    "news:276921939769121",
-    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9STG9zM2JHRFk2M1c1ck1FOHp1SjFuMU1xcFVnXzBqZ1k0cVBHNHdCSWE0UmQ5ZWg5TzhlMWZnWmU4UTQwUUZDUjZVQTJlcDJ4MlBnY3V5ODlfWW5kdHAyb0RCZWFreE0",
-    "news:93965701443720",
-    "url:https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVzhaVGg5UnRObGlUQ2dKV3ZBa19QMVdkSzJvdEJfb0FNM1VfM3llY04xYVZKRXV2ZFpIc0F3UlBUTEszYzlLOUNjSmU1ekdNcFZrVXdSMUVvOVdQWkpZQzdSZl9xZEFTRlY0",
-    "news:73510913954228",
-    "url:https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1V1RXRnFLVFpnWjVReGdqTVlPc19CVjFqME03NHFzd05fRUh4Q2R3ZlBtNElIUGdpUnlPb2RYa2ZiRmptQTlkUXRqdFZXX2RfdkFQaGpobV8wMWdFUEFRMDVkQWhOOVk"
-   ],
-   "img": "b7746fdad3e92b24e15777b93847582a",
-   "head": "속보) 나스닥 0.61%↓, 2만5000선 내줌 ",
-   "chats": [
-    "-1004462359818"
-   ]
-  },
-  {
    "id": 1216,
    "at": "2026-12-30T10:00:48.441705+09:00",
    "kind": "whale",
@@ -696,7 +649,28 @@
     "-1004462359818",
     "-1001852979246"
    ]
+  },
+  {
+   "id": 1258,
+   "at": "2027-01-02T09:00:41.732365+09:00",
+   "kind": "insight",
+   "fp": "63b40610fdc8e98f",
+   "refs": [
+    "news:197388460652444",
+    "url:https://www.blockmedia.co.kr/archives/1186051",
+    "news:278929212751515",
+    "url:https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+    "news:15205586574130",
+    "url:https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSRmV4U0s5aktxWC1mV2NONU9EMGV1VDJBdElsYTJNWGRxRzhCYzRLUElucWdvRWdUTlZKZnVCMENnSk9DU2dSVHhTa1cxRXNW",
+    "news:14581398304150",
+    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VcGphcXJPLXR4bUg1dXU1MXNwQU1ZWTRCUTJPb084RXB2anRwdHJSeXFRT3Vqb016aTBqeGlGeVNHcTg1dFZ0S2Mxd2g2U2U0V1RrcllraGnSAV5BVV95cUxQQnBEc21jX1BYNTUtUzFfd3VmdzZZckJFNFA5MktMUUhmdU9idlhDbDBMSVlVMnRuVklwTzlxQVNidmlEQWtZSW9ZWTdzTHpmbkFiSE91V29UVnBxNEF3"
+   ],
+   "img": "88f938194cfde701b71eb889be50b50b",
+   "head": "비트 4만8000달러 깨짐, 핵심은 롱 청산임 ",
+   "chats": [
+    "-1004462359818"
+   ]
   }
  ],
- "last_pub_at": "2027-01-02T07:04:23.001279+09:00"
+ "last_pub_at": "2027-01-02T09:00:41.732365+09:00"
 }
