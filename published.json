@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "id": 1219,
-   "at": "2026-12-30T12:04:43.425182+09:00",
-   "kind": "insight",
-   "fp": "35c47b65ecaa9ec8",
-   "refs": [
-    "news:27628141133749",
-    "url:https://www.blockmedia.co.kr/archives/1185018"
-   ],
-   "img": "c093e0a56fb7854dcbc547f9bbe124ea",
-   "head": "공정위가 네이버파이낸셜·두나무 결합을 막은 이유 ",
-   "chats": [
-    "-1004462359818",
-    "-1001852979246"
-   ]
-  },
-  {
    "id": 1220,
    "at": "2026-12-30T14:04:39.868968+09:00",
    "kind": "insight",
@@ -667,7 +651,33 @@
    "chats": [
     "-1004462359818"
    ]
+  },
+  {
+   "id": 1260,
+   "at": "2027-01-02T13:00:38.969877+09:00",
+   "kind": "insight",
+   "fp": "1f4bbcca70d2446d",
+   "refs": [
+    "news:38775082705824",
+    "url:https://www.blockmedia.co.kr/archives/1186111",
+    "news:229546009663624",
+    "url:https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xQjBGbWRaemhNb1ItUE01cGRsRTl6Z0ZXMWxUTkhaU2U2T0JrVUdzZENrbVFXTHJkcHd6XzhSLWhLRE9FbVkyLWZ3",
+    "news:238017202886588",
+    "url:https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kNmlYY1VjNTh3Q19hUjZkWWVXZUxYNW1FV1JHT1U5MVN1NDJBRDNnNWFBdUNhQ3NkMjFmRlJBWkxwOVo2dzVUTnRR",
+    "news:77286477806635",
+    "url:https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Hc25HWHBONER6RE01bnFmbVRmTVNGMFJ0UEphaDBJZTNrUnZZbDZCU2trdXlGYmZuenRRX1h4djhxamszUktCZTlvNV9QTnZrTnR2OUFmVXFEbVcw",
+    "news:190439049602817",
+    "url:https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4bXdNdEhaZDZnenB1R0lXU2RnOFU4cnN6ZnkwRW44eHA3dl9PbTRiWTRNS3VxZWE0WDFwWU9BdVc2ZmVBdVkxTTRB",
+    "news:267252747982324",
+    "url:https://news.google.com/rss/articles/CBMibkFVX3lxTE53S2JoRDhDOUI5NXVmTGhWWFh3djRYQzdpUzVwaEFLWEJULWx4R0M3ZTZiU1Bnbm01V1FIRWRMLTlpRVl4VDBvcjJObFZLME9fQ0RUclBfTFpQMzFycUNfdEUxQllrb0FYLXZKRm5B"
+   ],
+   "img": "67e2ed8267207fbd92d72795bb488521",
+   "head": "이란 보복 개시, 비트 하락이 전쟁 탓만은 아닌 듯 ",
+   "chats": [
+    "-1004462359818",
+    "-1001852979246"
+   ]
   }
  ],
- "last_pub_at": "2027-01-02T11:00:40.950186+09:00"
+ "last_pub_at": "2027-01-02T13:00:38.969877+09:00"
 }
